@@ -1,0 +1,65 @@
+{
+  "relative_to": "SourceCode",
+  "weights": [
+    {
+      "detector": "D0",
+      "file": "05_KetQuaThucNghiem/d0_2026-11-02_005524/model.pt",
+      "sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+      "size_bytes": 22588772,
+      "parent": null,
+      "model": "COCO-pretrained YOLOv8s, person class"
+    },
+    {
+      "detector": "D1",
+      "file": "05_KetQuaThucNghiem/d1_2026-11-02_005524/model.pt",
+      "sha256": "507a0ae77de0340462e78c3ea59347f19e804e6534d9b83774348d023d64704f",
+      "size_bytes": 22547946,
+      "parent": "d0_2026-11-02_005524",
+      "model": "YOLOv8s, CrowdHuman"
+    },
+    {
+      "detector": "D2",
+      "file": "05_KetQuaThucNghiem/d2_2026-11-02_174122/model.pt",
+      "sha256": "74a43db6bdb8d805eaffe547d94e429438ca19e3bf2b8c62f3bf3ae02ccf1d13",
+      "size_bytes": 22641725,
+      "parent": "d0_2026-11-02_005524",
+      "model": "YOLOv8s-CBAM, CrowdHuman"
+    },
+    {
+      "detector": "D3",
+      "file": "05_KetQuaThucNghiem/d3_2026-11-02_174122/model.pt",
+      "sha256": "50608cfec6f3c4e986ba1f01dc0126269dd9b11939f0ddb144d2f48721d6eb3e",
+      "size_bytes": 22533098,
+      "parent": "d1_2026-11-02_005524",
+      "model": "YOLOv8s, CrowdHuman then Camera 1 with 1,228 CrowdHuman images kept"
+    },
+    {
+      "detector": "D4",
+      "file": "05_KetQuaThucNghiem/d4_2026-11-02_174122/model.pt",
+      "sha256": "9a970a5557b6bb925972bc4c2c4829ec5021c9491c99c0050d740780831454b4",
+      "size_bytes": 22626301,
+      "parent": "d2_2026-11-02_174122",
+      "model": "YOLOv8s-CBAM, CrowdHuman then Camera 1 with 1,228 CrowdHuman images kept"
+    }
+  ],
+  "wbf_inputs": {
+    "D5": [
+      "D1",
+      "D3"
+    ],
+    "D6": [
+      "D2",
+      "D4"
+    ],
+    "D7": [
+      "D3",
+      "D4"
+    ]
+  },
+  "annotation_helper": {
+    "model": "RT-DETR-L",
+    "file": "03_DuLieu/weights/annotation_helper/rtdetr-l.pt",
+    "sha256": "6de60b10d4bc566f00cda0f5b4d64afe4b66d48dc9695d2171effb7859d8e73f",
+    "purpose": "Generate annotation proposals for manual review"
+  }
+}

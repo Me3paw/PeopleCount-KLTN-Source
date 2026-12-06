@@ -1,0 +1,5 @@
+Dữ liệu công khai sử dụng trong demo
+UCSD Pedestrian Walkway, Chan và Vasconcelos.
+Vạch và nhãn đếm qua vạch, Ma và Chan.
+Trang học liệu của phòng thí nghiệm VISAL: https://visal.cs.cityu.edu.hk/downloads/
+Đoạn minh họa gồm khung 650 đến 909 theo chỉ số từ 0, lấy ngoài phần kiểm thử đã khóa.

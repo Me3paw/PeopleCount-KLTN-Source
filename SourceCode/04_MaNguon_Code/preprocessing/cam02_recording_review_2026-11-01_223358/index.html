@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cam02 Full Recording Review</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div><small>CAM02 · PRIVATE EVENT REVIEW</small><h1>Full recording review</h1><p id="status" role="status">Loading Camera 2 reviews…</p></div><div class="totals">Saved reviewed events <span id="totals"></span></div></header>
+<main><aside><h2>Recordings</h2><p id="recordingCount"></p><nav id="recordings"></nav></aside><section id="workspace" hidden>
+<div class="player"><div id="videoBox" class="videoBox"><div id="videoFrame"><video id="video" preload="metadata"></video><svg id="line" preserveAspectRatio="none"></svg></div></div><div class="controls"><button id="play">Play</button><label>Speed <select id="speed"><option>0.5</option><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option><option>2</option><option>3</option><option>4</option><option>5</option></select>×</label><label>Timeline zoom <button id="zoomOut">−</button> <span id="zoom">100%</span> <button id="zoomIn">+</button></label><span id="time">0:00 / 0:00</span></div></div>
+<div id="timelineWrap"><div id="timeline"><div id="cutSpans"></div><div id="markers"></div><input id="seek" type="range" min="0" max="1" value="0" step="0.001" aria-label="Seek full recording"></div></div><p class="help">Green timestamps: IN. Red timestamps: OUT. ! means not yet reviewed. Use Mark reviewed or fix the event, then Save changes. Saves are shared with 8766. Times use the original recording; edited parts remain separate. Timeline clicks seek; in move mode, select a flag then click once to move it. ← / → seek exactly 5 seconds; Space plays or pauses.</p>
+<div class="tools"><button id="add">P · Add event at playback time</button><fieldset><legend>Direction</legend><label><input type="radio" name="direction" value="IN" checked> IN (1)</label><label><input type="radio" name="direction" value="OUT"> OUT (2)</label></fieldset><button id="move">Move existing marker</button><button id="delete" disabled>Delete selected flag (D)</button><span id="moveHint"></span><button id="save" class="primary">Save changes</button><span id="saveState">Saved</span><span id="staleActions" hidden><button id="discardStale" type="button">Discard stale draft and reload</button></span></div>
+<h2>Events for this recording</h2><div id="eventTable"></div>
+</section><section id="empty">Select a recording to review its full sampled video.</section></main>
+<script src="/app.js"></script>
+</body></html>

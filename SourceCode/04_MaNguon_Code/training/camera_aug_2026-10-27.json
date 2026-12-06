@@ -1,0 +1,9 @@
+{
+  "lens": {"p": 0.05, "k_max": 0.08},
+  "grey": {"p": 0.2},
+  "lowres": {"p": 0.1, "factor_min": 2.0, "factor_max": 4.0},
+  "blur": {"p": 0.05, "sigma_min": 0.5, "sigma_max": 1.5},
+  "jpeg": {"p": 0.05, "quality_min": 30, "quality_max": 70},
+  "min_box_px": 2,
+  "min_area_kept": 0.1
+}

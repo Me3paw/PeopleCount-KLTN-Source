@@ -1,0 +1,9 @@
+# Main environment (.venv, Python 3.14) as installed 2026-11-03 for package 004.
+ultralytics==8.4.124
+numpy==2.5.2
+scipy==1.18.1
+opencv-python==5.0.0.93
+# WBF authors' reference package (DEC-068/111); wheel SHA-256 below.
+ensemble-boxes==1.0.10  # sha256 125a422a809336e32e8b129466b8bf39a73cb82acc286fda791dc8e61bb137db
+# A14 demo interface (package 008, owner approval of A14, 4 Nov 2026); installed after the final run.
+gradio==6.31.0

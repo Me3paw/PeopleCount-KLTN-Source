@@ -1,0 +1,277 @@
+{
+  "D2_T0": {
+    "detector": "D2",
+    "hota": 0.48279605714968304,
+    "idf1": 0.5978151456392977,
+    "inherited_t2_high_thresh": null,
+    "mota": 0.5813323436630172,
+    "settings_10fps": {
+      "conf": 0.5,
+      "gate": 0.05,
+      "max_age": 5
+    },
+    "settings_converted": {
+      "MOT17-02": {
+        "conf": 0.5,
+        "gate": 0.016666666666666666,
+        "max_age": 15
+      },
+      "MOT17-04": {
+        "conf": 0.5,
+        "gate": 0.016666666666666666,
+        "max_age": 15
+      },
+      "MOT17-05": {
+        "conf": 0.5,
+        "gate": 0.03571428571428571,
+        "max_age": 7
+      },
+      "MOT17-09": {
+        "conf": 0.5,
+        "gate": 0.016666666666666666,
+        "max_age": 15
+      },
+      "MOT17-10": {
+        "conf": 0.5,
+        "gate": 0.016666666666666666,
+        "max_age": 15
+      },
+      "MOT17-11": {
+        "conf": 0.5,
+        "gate": 0.016666666666666666,
+        "max_age": 15
+      },
+      "MOT17-13": {
+        "conf": 0.5,
+        "gate": 0.02,
+        "max_age": 13
+      }
+    },
+    "steps": [
+      {
+        "left": 1,
+        "rule": "MOT17 second-half HOTA at three decimals",
+        "value": 0.483
+      }
+    ],
+    "tracker": "T0"
+  },
+  "D2_T1": {
+    "detector": "D2",
+    "hota": 0.4876030281994141,
+    "idf1": 0.6026468313254288,
+    "inherited_t2_high_thresh": null,
+    "mota": 0.584208573019113,
+    "settings_10fps": {
+      "conf": 0.5,
+      "gate": 0.05,
+      "max_age": 30
+    },
+    "settings_converted": {
+      "MOT17-02": {
+        "conf": 0.5,
+        "gate": 0.016666666666666666,
+        "max_age": 90
+      },
+      "MOT17-04": {
+        "conf": 0.5,
+        "gate": 0.016666666666666666,
+        "max_age": 90
+      },
+      "MOT17-05": {
+        "conf": 0.5,
+        "gate": 0.03571428571428571,
+        "max_age": 42
+      },
+      "MOT17-09": {
+        "conf": 0.5,
+        "gate": 0.016666666666666666,
+        "max_age": 90
+      },
+      "MOT17-10": {
+        "conf": 0.5,
+        "gate": 0.016666666666666666,
+        "max_age": 90
+      },
+      "MOT17-11": {
+        "conf": 0.5,
+        "gate": 0.016666666666666666,
+        "max_age": 90
+      },
+      "MOT17-13": {
+        "conf": 0.5,
+        "gate": 0.02,
+        "max_age": 75
+      }
+    },
+    "steps": [
+      {
+        "left": 1,
+        "rule": "MOT17 second-half HOTA at three decimals",
+        "value": 0.488
+      }
+    ],
+    "tracker": "T1"
+  },
+  "D2_T2": {
+    "detector": "D2",
+    "hota": 0.5436210351954047,
+    "idf1": 0.7005462636829561,
+    "inherited_t2_high_thresh": null,
+    "mota": 0.6000927815921321,
+    "settings_10fps": {
+      "high_thresh": 0.6,
+      "max_age": 30
+    },
+    "settings_converted": {
+      "MOT17-02": {
+        "high_thresh": 0.6,
+        "max_age": 90
+      },
+      "MOT17-04": {
+        "high_thresh": 0.6,
+        "max_age": 90
+      },
+      "MOT17-05": {
+        "high_thresh": 0.6,
+        "max_age": 42
+      },
+      "MOT17-09": {
+        "high_thresh": 0.6,
+        "max_age": 90
+      },
+      "MOT17-10": {
+        "high_thresh": 0.6,
+        "max_age": 90
+      },
+      "MOT17-11": {
+        "high_thresh": 0.6,
+        "max_age": 90
+      },
+      "MOT17-13": {
+        "high_thresh": 0.6,
+        "max_age": 75
+      }
+    },
+    "steps": [
+      {
+        "left": 1,
+        "rule": "MOT17 second-half HOTA at three decimals",
+        "value": 0.544
+      }
+    ],
+    "tracker": "T2"
+  },
+  "D2_T3": {
+    "detector": "D2",
+    "hota": 0.5432330780989342,
+    "idf1": 0.70280836374601,
+    "inherited_t2_high_thresh": 0.6,
+    "mota": 0.6061421413991465,
+    "settings_10fps": {
+      "max_age": 30,
+      "new_track_thresh": 0.6
+    },
+    "settings_converted": {
+      "MOT17-02": {
+        "max_age": 90,
+        "new_track_thresh": 0.6
+      },
+      "MOT17-04": {
+        "max_age": 90,
+        "new_track_thresh": 0.6
+      },
+      "MOT17-05": {
+        "max_age": 42,
+        "new_track_thresh": 0.6
+      },
+      "MOT17-09": {
+        "max_age": 90,
+        "new_track_thresh": 0.6
+      },
+      "MOT17-10": {
+        "max_age": 90,
+        "new_track_thresh": 0.6
+      },
+      "MOT17-11": {
+        "max_age": 90,
+        "new_track_thresh": 0.6
+      },
+      "MOT17-13": {
+        "max_age": 75,
+        "new_track_thresh": 0.6
+      }
+    },
+    "steps": [
+      {
+        "left": 1,
+        "rule": "MOT17 second-half HOTA at three decimals",
+        "value": 0.543
+      }
+    ],
+    "tracker": "T3"
+  },
+  "D2_T4": {
+    "detector": "D2",
+    "hota": 0.5442554676151447,
+    "idf1": 0.7024306715669897,
+    "inherited_t2_high_thresh": 0.6,
+    "mota": 0.6048431991092967,
+    "settings_10fps": {
+      "ema_alpha": 0.8,
+      "max_age": 15,
+      "new_track_thresh": 0.6
+    },
+    "settings_converted": {
+      "MOT17-02": {
+        "ema_alpha": 0.9283177667225558,
+        "max_age": 45,
+        "new_track_thresh": 0.6
+      },
+      "MOT17-04": {
+        "ema_alpha": 0.9283177667225558,
+        "max_age": 45,
+        "new_track_thresh": 0.6
+      },
+      "MOT17-05": {
+        "ema_alpha": 0.8526652466135367,
+        "max_age": 21,
+        "new_track_thresh": 0.6
+      },
+      "MOT17-09": {
+        "ema_alpha": 0.9283177667225558,
+        "max_age": 45,
+        "new_track_thresh": 0.6
+      },
+      "MOT17-10": {
+        "ema_alpha": 0.9283177667225558,
+        "max_age": 45,
+        "new_track_thresh": 0.6
+      },
+      "MOT17-11": {
+        "ema_alpha": 0.9283177667225558,
+        "max_age": 45,
+        "new_track_thresh": 0.6
+      },
+      "MOT17-13": {
+        "ema_alpha": 0.9146101038546527,
+        "max_age": 38,
+        "new_track_thresh": 0.6
+      }
+    },
+    "steps": [
+      {
+        "left": 3,
+        "rule": "MOT17 second-half HOTA at three decimals",
+        "value": 0.544
+      },
+      {
+        "left": 1,
+        "rule": "higher IDF1 at three decimals",
+        "value": 0.702
+      }
+    ],
+    "tracker": "T4"
+  },
+  "sha256": "35dd002b71cc6db02b571d23b085baf7701fe3430b6e91af5bff733df769049e"
+}

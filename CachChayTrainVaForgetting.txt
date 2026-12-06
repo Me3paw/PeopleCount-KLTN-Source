@@ -1,0 +1,73 @@
+MÃ NGUỒN HUẤN LUYỆN VÀ CHUẨN BỊ DỮ LIỆU
+PeopleCount · Đề tài 39
+
+Chạy các lệnh dưới đây từ thư mục SourceCode, sau khi cài thư viện theo HuongDanSuDung.pdf.
+
+1. Chuẩn bị dữ liệu
+
+- CrowdHuman: 04_MaNguon_Code/preprocessing/crowdhuman_greyfill_2026-10-25_144700.py đọc ảnh JPEG tại 03_DuLieu/public/processed/crowdhuman/images/{train,val} và nhãn ODGT tại annotations/annotation_{train,val}. Script chuyển nhãn sang YOLO và tô xám vùng ignore. Truyền --output tới thư mục mới.
+- Camera 1: 04_MaNguon_Code/preprocessing/build_d01_training_set_2026-11-01_015757.py đọc bản xuất CVAT, tệp trạng thái nhãn và danh sách clip qua --export, --annotation, --clips-csv; ghi tập YOLO vào --out. Tập này cần đầu vào Camera 1 được cấp quyền và manifest chấp nhận sau kiểm tra. H6 chỉ phục vụ chấm điểm riêng.
+- UCSD / Grand Central: 04_MaNguon_Code/pipeline_2026-12-06_195923/tools/public_inputs.py chuyển đầu vào và nhãn đếm cho hai bộ công khai. Xem --help sau khi đặt PYTHONPATH theo hướng dẫn.
+
+2. Tạo dữ liệu replay chung cho D3 và D4
+
+P=04_MaNguon_Code
+T="$P/training"
+python "$P/forgetting/prepare_forgetting_replay.py" \
+    --camera "<thu_muc_Camera1>" \
+    --camera-manifest "<manifest_Camera1_da_duyet.json>" \
+    --crowdhuman "<thu_muc_CrowdHuman_da_to_xam>" \
+    --expected-sample "$T/crowdhuman_replay_sample.txt" \
+    --out "<thu_muc_replay_moi>"
+
+Script tái hiện phần chọn ảnh trong fi_package.py. Tên ảnh CrowdHuman train được sắp xếp, xáo trộn với seed 42, lấy số lượng bằng tập Camera 1 train. Bản lưu chứa danh sách chuẩn gồm 1.228 ảnh. Đầu ra giữ split held-out của Camera 1 để chọn checkpoint.
+
+3. Huấn luyện
+
+- Entry point chung: 04_MaNguon_Code/training/train_camaug_2026-11-01_021903.py.
+- D1/D2: đặt --stage crowdhuman; chọn --branch yolov8s / yolov8s_cbam; dùng camera_aug_2026-10-27.json và settings_crowdhuman_camaug_2026-10-27.json trong training. Cung cấp YAML, manifest đã duyệt, D0 qua --weights và thư mục mới qua --output.
+- D3/D4: đặt --stage camera1; dùng camera_aug_camera1_2026-11-01_015757.json và settings_d3_d4_replay.json. Cung cấp data.yaml, manifest.json từ bước 2. D3 tiếp tục từ D1, D4 từ D2, với --parent trỏ tới file model.pt và --parent-manifest trỏ tới KetQuaVaLog/HuanLuyen/D1 hoặc D2/run_metadata.json, tính từ thư mục SourceCode_Demo.
+- Chạy --dry-run để kiểm tra tham số và mã băm trước khi huấn luyện. --output phải là thư mục mới dưới .private_data hoặc 03_DuLieu/weights. Trình huấn luyện gốc ghi Git HEAD vào metadata, nên lần chạy đầy đủ cần đặt mã vào checkout có commit cục bộ.
+
+Ví dụ kiểm tra cấu hình D3 từ SourceCode
+
+T=04_MaNguon_Code/training
+python "$T/train_camaug_2026-11-01_021903.py" \
+    --branch yolov8s --stage camera1 \
+    --camera-aug "$T/camera_aug_camera1_2026-11-01_015757.json" \
+    --settings "$T/settings_d3_d4_replay.json" \
+    --data "<thu_muc_replay_moi>/data.yaml" \
+    --manifest "<thu_muc_replay_moi>/manifest.json" \
+    --parent 05_KetQuaThucNghiem/d1_2026-11-02_005524/model.pt \
+    --parent-manifest ../KetQuaVaLog/HuanLuyen/D1/run_metadata.json \
+    --output 03_DuLieu/weights/d3_rebuild --dry-run
+
+4. Đối chiếu forgetting
+
+- KetQuaVaLog/Forgetting/scores.csv chứa kết quả đã lưu của đợt điều tra. Trong bảng lịch sử, d3b/d4b là D3/D4 được chọn; d3/d4 là hai mô hình trước khi dùng replay.
+- 04_MaNguon_Code/forgetting/evaluate_forgetting.py là phiên bản đóng gói của luồng đánh giá fi_val.py. Script nạp các trọng số chốt, chạy trên CrowdHuman validation và ghi điểm cùng chênh lệch mAP50-95 của D1→D3 và D2→D4.
+- Ví dụ: python 04_MaNguon_Code/forgetting/evaluate_forgetting.py --crowdhuman-data "<CrowdHuman>/data.yaml" --out "<thu_muc_ket_qua_moi>" --device 0
+
+Gói kèm các tệp trọng số, cấu hình và kết quả đã lưu. Ảnh/video Camera 1, export CVAT và nhãn nội bộ cần lấy từ bản lưu có quyền truy cập.
+
+5. Gợi ý nhãn và rà soát thủ công
+
+Trong các ví dụ sau, đặt P=04_MaNguon_Code/preprocessing từ SourceCode. Môi trường chuẩn bị nhãn được ghim phiên bản trong requirements.lock. Các công cụ giải mã video cần FFmpeg/FFprobe.
+
+Gợi ý hộp người và vệt theo dõi
+- annotation_helper_current_2026-10-19_192521.py gọi bộ sinh gợi ý RT-DETR-L + BoT-SORT. Trọng số RT-DETR-L nằm trong 03_DuLieu/weights/annotation_helper/ để chạy đúng launcher. Các gợi ý do phần mềm sinh cần người kiểm tra, sửa hoặc bỏ.
+- Chuẩn bị một phiên mới với video D01_*.mp4 hoặc D02_*.mp4 do người dùng cung cấp:
+  python "$P/annotation_helper_current_2026-10-19_192521.py" prepare --sources "<video_goc_duoc_cap_quyen>" --run "<thu_muc_phien_moi>"
+- Dùng lệnh run và status với cùng tham số --run để xử lý và theo dõi phiên. Bản mã đóng gói yêu cầu --sources khi tạo phiên mới; hash mã của các phiên cũ gắn với bản gốc.
+
+Rà soát video trong trình duyệt
+- Camera 1, video đầy đủ: d01_audit_selector_2026-10-31_230928/server.py --data-root "<ban_sao_audit_Camera1>" --port 8768. Chuẩn bị thư mục audit bằng prepare_d01_audit_2026-10-18_193056.py; prepare_flags.py đánh dấu các mốc cần xem lại từ gợi ý theo dõi.
+- Camera 2, video đầy đủ: cam02_recording_review_2026-11-01_223358/server.py --review-root "<ban_sao_review_Camera2>" --port 8767. Bước chuẩn bị trong cam02_event_review_2026-11-01_182036/prepare.py nhận --review-root, --line và --output.
+- Camera 2, duyệt các đoạn đề xuất: cam02_clip_review_2026-11-02_165446/build_proposals.py tạo proposals.json từ phiên review. Dùng server.py ở cùng thư mục với --review-root, --proposal-file và --port 8767. Hai màn hình Camera 2 dùng chung mô-đun lưu sự kiện và kiểm tra hình học.
+- Mở http://127.0.0.1 với cổng tương ứng. Camera 2 cần tệp vạch đếm đã khóa đúng SHA-256 tại đường dẫn tương đối khai báo trong server.py. Chọn cổng riêng nếu chạy đồng thời. Mỗi lần lưu sẽ thay đổi bản sao phiên review được truyền vào, vì vậy dùng bản sao được tạo cho phiên đó.
+
+Tạo clip và xuất nhãn
+- export_d01_clips_2026-10-18_232829.py tạo danh sách và xuất clip Camera 1 từ bản audit. --support nhận danh sách đoạn bổ sung do người phụ trách cung cấp, với mỗi hàng là [loại, tên video, giây bắt đầu, giây kết thúc, ghi chú].
+- annotation_tasks_2026-10-28_012924.py và annotation_tasks_cam02_2026-11-02_175728.py chuẩn bị tác vụ CVAT hai camera. Camera 1 nhận --draw và đọc gợi ý từ vị trí PEOPLECOUNT_PROPOSALS_ROOT.
+- import_cctv_review_2026-10-18_015000.py nạp gợi ý; export_cvat_labels_2026-11-01_002023.py xuất nhãn sau rà soát. Khi cần truy cập CVAT cục bộ, biến CVAT_CREDENTIALS_FILE trỏ tới tệp do người dùng quản lý có hai dòng Username: ... và Password: ...
+- lock_d01_events_2026-11-01_001308.py và lock_d02_events_2026-11-02_175728.py ghi bản khóa sự kiện đã duyệt. Nhãn và video của lần chạy gốc được quản lý riêng.

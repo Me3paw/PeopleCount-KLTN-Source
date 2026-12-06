@@ -1,0 +1,277 @@
+{
+  "D7_T0": {
+    "detector": "D7",
+    "hota": 0.4921992582975411,
+    "idf1": 0.5912564275910106,
+    "inherited_t2_high_thresh": null,
+    "mota": 0.5649842271293375,
+    "settings_10fps": {
+      "conf": 0.3,
+      "gate": 0.03,
+      "max_age": 5
+    },
+    "settings_converted": {
+      "MOT17-02": {
+        "conf": 0.3,
+        "gate": 0.01,
+        "max_age": 15
+      },
+      "MOT17-04": {
+        "conf": 0.3,
+        "gate": 0.01,
+        "max_age": 15
+      },
+      "MOT17-05": {
+        "conf": 0.3,
+        "gate": 0.02142857142857143,
+        "max_age": 7
+      },
+      "MOT17-09": {
+        "conf": 0.3,
+        "gate": 0.01,
+        "max_age": 15
+      },
+      "MOT17-10": {
+        "conf": 0.3,
+        "gate": 0.01,
+        "max_age": 15
+      },
+      "MOT17-11": {
+        "conf": 0.3,
+        "gate": 0.01,
+        "max_age": 15
+      },
+      "MOT17-13": {
+        "conf": 0.3,
+        "gate": 0.012,
+        "max_age": 13
+      }
+    },
+    "steps": [
+      {
+        "left": 1,
+        "rule": "MOT17 second-half HOTA at three decimals",
+        "value": 0.492
+      }
+    ],
+    "tracker": "T0"
+  },
+  "D7_T1": {
+    "detector": "D7",
+    "hota": 0.48293490727761135,
+    "idf1": 0.5737201155429906,
+    "inherited_t2_high_thresh": null,
+    "mota": 0.5801632956021525,
+    "settings_10fps": {
+      "conf": 0.3,
+      "gate": 0.05,
+      "max_age": 30
+    },
+    "settings_converted": {
+      "MOT17-02": {
+        "conf": 0.3,
+        "gate": 0.016666666666666666,
+        "max_age": 90
+      },
+      "MOT17-04": {
+        "conf": 0.3,
+        "gate": 0.016666666666666666,
+        "max_age": 90
+      },
+      "MOT17-05": {
+        "conf": 0.3,
+        "gate": 0.03571428571428571,
+        "max_age": 42
+      },
+      "MOT17-09": {
+        "conf": 0.3,
+        "gate": 0.016666666666666666,
+        "max_age": 90
+      },
+      "MOT17-10": {
+        "conf": 0.3,
+        "gate": 0.016666666666666666,
+        "max_age": 90
+      },
+      "MOT17-11": {
+        "conf": 0.3,
+        "gate": 0.016666666666666666,
+        "max_age": 90
+      },
+      "MOT17-13": {
+        "conf": 0.3,
+        "gate": 0.02,
+        "max_age": 75
+      }
+    },
+    "steps": [
+      {
+        "left": 1,
+        "rule": "MOT17 second-half HOTA at three decimals",
+        "value": 0.483
+      }
+    ],
+    "tracker": "T1"
+  },
+  "D7_T2": {
+    "detector": "D7",
+    "hota": 0.5465970414268903,
+    "idf1": 0.6950484646841297,
+    "inherited_t2_high_thresh": null,
+    "mota": 0.5894971237706439,
+    "settings_10fps": {
+      "high_thresh": 0.4,
+      "max_age": 30
+    },
+    "settings_converted": {
+      "MOT17-02": {
+        "high_thresh": 0.4,
+        "max_age": 90
+      },
+      "MOT17-04": {
+        "high_thresh": 0.4,
+        "max_age": 90
+      },
+      "MOT17-05": {
+        "high_thresh": 0.4,
+        "max_age": 42
+      },
+      "MOT17-09": {
+        "high_thresh": 0.4,
+        "max_age": 90
+      },
+      "MOT17-10": {
+        "high_thresh": 0.4,
+        "max_age": 90
+      },
+      "MOT17-11": {
+        "high_thresh": 0.4,
+        "max_age": 90
+      },
+      "MOT17-13": {
+        "high_thresh": 0.4,
+        "max_age": 75
+      }
+    },
+    "steps": [
+      {
+        "left": 2,
+        "rule": "MOT17 second-half HOTA at three decimals",
+        "value": 0.547
+      },
+      {
+        "left": 1,
+        "rule": "higher IDF1 at three decimals",
+        "value": 0.695
+      }
+    ],
+    "tracker": "T2"
+  },
+  "D7_T3": {
+    "detector": "D7",
+    "hota": 0.5445208828139337,
+    "idf1": 0.6941788290555276,
+    "inherited_t2_high_thresh": 0.4,
+    "mota": 0.598515494525886,
+    "settings_10fps": {
+      "max_age": 30,
+      "new_track_thresh": 0.4
+    },
+    "settings_converted": {
+      "MOT17-02": {
+        "max_age": 90,
+        "new_track_thresh": 0.4
+      },
+      "MOT17-04": {
+        "max_age": 90,
+        "new_track_thresh": 0.4
+      },
+      "MOT17-05": {
+        "max_age": 42,
+        "new_track_thresh": 0.4
+      },
+      "MOT17-09": {
+        "max_age": 90,
+        "new_track_thresh": 0.4
+      },
+      "MOT17-10": {
+        "max_age": 90,
+        "new_track_thresh": 0.4
+      },
+      "MOT17-11": {
+        "max_age": 90,
+        "new_track_thresh": 0.4
+      },
+      "MOT17-13": {
+        "max_age": 75,
+        "new_track_thresh": 0.4
+      }
+    },
+    "steps": [
+      {
+        "left": 1,
+        "rule": "MOT17 second-half HOTA at three decimals",
+        "value": 0.545
+      }
+    ],
+    "tracker": "T3"
+  },
+  "D7_T4": {
+    "detector": "D7",
+    "hota": 0.5461863917140692,
+    "idf1": 0.695394889785912,
+    "inherited_t2_high_thresh": 0.4,
+    "mota": 0.5955093709408054,
+    "settings_10fps": {
+      "ema_alpha": 0.5,
+      "max_age": 30,
+      "new_track_thresh": 0.4
+    },
+    "settings_converted": {
+      "MOT17-02": {
+        "ema_alpha": 0.7937005259840998,
+        "max_age": 90,
+        "new_track_thresh": 0.4
+      },
+      "MOT17-04": {
+        "ema_alpha": 0.7937005259840998,
+        "max_age": 90,
+        "new_track_thresh": 0.4
+      },
+      "MOT17-05": {
+        "ema_alpha": 0.6095068271022377,
+        "max_age": 42,
+        "new_track_thresh": 0.4
+      },
+      "MOT17-09": {
+        "ema_alpha": 0.7937005259840998,
+        "max_age": 90,
+        "new_track_thresh": 0.4
+      },
+      "MOT17-10": {
+        "ema_alpha": 0.7937005259840998,
+        "max_age": 90,
+        "new_track_thresh": 0.4
+      },
+      "MOT17-11": {
+        "ema_alpha": 0.7937005259840998,
+        "max_age": 90,
+        "new_track_thresh": 0.4
+      },
+      "MOT17-13": {
+        "ema_alpha": 0.757858283255199,
+        "max_age": 75,
+        "new_track_thresh": 0.4
+      }
+    },
+    "steps": [
+      {
+        "left": 1,
+        "rule": "MOT17 second-half HOTA at three decimals",
+        "value": 0.546
+      }
+    ],
+    "tracker": "T4"
+  },
+  "sha256": "9519048b04bc61e7cec72d52079b09883d6004d6ccc45e2fcf4a03d58cb43510"
+}

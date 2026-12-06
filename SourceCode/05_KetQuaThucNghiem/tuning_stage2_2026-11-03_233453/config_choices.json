@@ -1,0 +1,7642 @@
+{
+  "D0_T0_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D0",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.05,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.574468085106383,
+    "f1_raw": 0.5425531914893617,
+    "fn": 30,
+    "fp": 50,
+    "name": "D0_T0_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.574
+      }
+    ],
+    "tp": 54,
+    "wape": 54.76190476190476,
+    "wape_raw": 54.76190476190476
+  },
+  "D0_T0_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D0",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.05,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.5390070921985816,
+    "f1_raw": 0.5106382978723404,
+    "fn": 46,
+    "fp": 19,
+    "name": "D0_T0_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.539
+      }
+    ],
+    "tp": 38,
+    "wape": 58.333333333333336,
+    "wape_raw": 58.333333333333336
+  },
+  "D0_T0_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D0",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.05,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.5774647887323944,
+    "f1_raw": 0.5352112676056338,
+    "fn": 43,
+    "fp": 17,
+    "name": "D0_T0_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.577
+      }
+    ],
+    "tp": 41,
+    "wape": 50.0,
+    "wape_raw": 50.0
+  },
+  "D0_T0_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D0",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.5693430656934306,
+    "f1_raw": 0.5255474452554745,
+    "fn": 45,
+    "fp": 14,
+    "name": "D0_T0_C3",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.569
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 48.80952380952381
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 39,
+    "wape": 48.80952380952381,
+    "wape_raw": 48.80952380952381
+  },
+  "D0_T0_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D0",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.496,
+    "f1_raw": 0.464,
+    "fn": 53,
+    "fp": 10,
+    "name": "D0_T0_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.496
+      }
+    ],
+    "tp": 31,
+    "wape": 60.714285714285715,
+    "wape_raw": 60.714285714285715
+  },
+  "D0_T0_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D0",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.5384615384615384,
+    "f1_raw": 0.47692307692307695,
+    "fn": 49,
+    "fp": 11,
+    "name": "D0_T0_C5",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.538
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 54.76190476190476
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 35,
+    "wape": 54.76190476190476,
+    "wape_raw": 54.76190476190476
+  },
+  "D0_T1_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D0",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.05,
+        "max_age": 15
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.5157894736842106,
+    "f1_raw": 0.4842105263157895,
+    "fn": 35,
+    "fp": 57,
+    "name": "D0_T1_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.516
+      }
+    ],
+    "tp": 49,
+    "wape": 61.904761904761905,
+    "wape_raw": 61.904761904761905
+  },
+  "D0_T1_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D0",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.05,
+        "max_age": 15
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.4689655172413793,
+    "f1_raw": 0.42758620689655175,
+    "fn": 50,
+    "fp": 27,
+    "name": "D0_T1_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.469
+      }
+    ],
+    "tp": 34,
+    "wape": 63.095238095238095,
+    "wape_raw": 63.095238095238095
+  },
+  "D0_T1_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D0",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.05,
+        "max_age": 15,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.4897959183673469,
+    "f1_raw": 0.46258503401360546,
+    "fn": 48,
+    "fp": 27,
+    "name": "D0_T1_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.49
+      }
+    ],
+    "tp": 36,
+    "wape": 58.333333333333336,
+    "wape_raw": 58.333333333333336
+  },
+  "D0_T1_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D0",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 15
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.49645390070921985,
+    "f1_raw": 0.45390070921985815,
+    "fn": 49,
+    "fp": 22,
+    "name": "D0_T1_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.496
+      }
+    ],
+    "tp": 35,
+    "wape": 53.57142857142857,
+    "wape_raw": 53.57142857142857
+  },
+  "D0_T1_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D0",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 15
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.43410852713178294,
+    "f1_raw": 0.3875968992248062,
+    "fn": 56,
+    "fp": 17,
+    "name": "D0_T1_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.434
+      }
+    ],
+    "tp": 28,
+    "wape": 63.095238095238095,
+    "wape_raw": 63.095238095238095
+  },
+  "D0_T1_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D0",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 15,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.4626865671641791,
+    "f1_raw": 0.417910447761194,
+    "fn": 53,
+    "fp": 19,
+    "name": "D0_T1_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.463
+      }
+    ],
+    "tp": 31,
+    "wape": 59.523809523809526,
+    "wape_raw": 59.523809523809526
+  },
+  "D0_T2_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D0",
+      "settings_10fps": {
+        "high_thresh": 0.4,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.5542168674698795,
+    "f1_raw": 0.5180722891566265,
+    "fn": 38,
+    "fp": 36,
+    "name": "D0_T2_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.554
+      }
+    ],
+    "tp": 46,
+    "wape": 50.0,
+    "wape_raw": 50.0
+  },
+  "D0_T2_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D0",
+      "settings_10fps": {
+        "high_thresh": 0.4,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.4166666666666667,
+    "f1_raw": 0.38333333333333336,
+    "fn": 59,
+    "fp": 11,
+    "name": "D0_T2_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.417
+      }
+    ],
+    "tp": 25,
+    "wape": 64.28571428571429,
+    "wape_raw": 64.28571428571429
+  },
+  "D0_T2_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D0",
+      "settings_10fps": {
+        "high_thresh": 0.4,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.5190839694656488,
+    "f1_raw": 0.48854961832061067,
+    "fn": 50,
+    "fp": 13,
+    "name": "D0_T2_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.519
+      }
+    ],
+    "tp": 34,
+    "wape": 51.19047619047619,
+    "wape_raw": 51.19047619047619
+  },
+  "D0_T2_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D0",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "high_thresh": 0.4,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.5203252032520326,
+    "f1_raw": 0.4878048780487805,
+    "fn": 52,
+    "fp": 7,
+    "name": "D0_T2_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.52
+      }
+    ],
+    "tp": 32,
+    "wape": 58.333333333333336,
+    "wape_raw": 58.333333333333336
+  },
+  "D0_T2_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D0",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "high_thresh": 0.4,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.3963963963963964,
+    "f1_raw": 0.36036036036036034,
+    "fn": 62,
+    "fp": 5,
+    "name": "D0_T2_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.396
+      }
+    ],
+    "tp": 22,
+    "wape": 72.61904761904762,
+    "wape_raw": 72.61904761904762
+  },
+  "D0_T2_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D0",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.01,
+        "high_thresh": 0.4,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.48695652173913045,
+    "f1_raw": 0.45217391304347826,
+    "fn": 56,
+    "fp": 3,
+    "name": "D0_T2_C5",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.487
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 67.85714285714286
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.01
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 28,
+    "wape": 67.85714285714286,
+    "wape_raw": 67.85714285714286
+  },
+  "D0_T3_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D0",
+      "settings_10fps": {
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.5222929936305732,
+    "f1_raw": 0.5095541401273885,
+    "fn": 43,
+    "fp": 32,
+    "name": "D0_T3_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.522
+      }
+    ],
+    "tp": 41,
+    "wape": 51.19047619047619,
+    "wape_raw": 51.19047619047619
+  },
+  "D0_T3_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D0",
+      "settings_10fps": {
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.39344262295081966,
+    "f1_raw": 0.39344262295081966,
+    "fn": 60,
+    "fp": 14,
+    "name": "D0_T3_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.393
+      }
+    ],
+    "tp": 24,
+    "wape": 66.66666666666667,
+    "wape_raw": 66.66666666666667
+  },
+  "D0_T3_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D0",
+      "settings_10fps": {
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.4838709677419355,
+    "f1_raw": 0.4838709677419355,
+    "fn": 54,
+    "fp": 10,
+    "name": "D0_T3_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.484
+      }
+    ],
+    "tp": 30,
+    "wape": 61.904761904761905,
+    "wape_raw": 61.904761904761905
+  },
+  "D0_T3_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D0",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.4915254237288136,
+    "f1_raw": 0.4745762711864407,
+    "fn": 55,
+    "fp": 5,
+    "name": "D0_T3_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.492
+      }
+    ],
+    "tp": 29,
+    "wape": 64.28571428571429,
+    "wape_raw": 64.28571428571429
+  },
+  "D0_T3_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D0",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.38181818181818183,
+    "f1_raw": 0.36363636363636365,
+    "fn": 63,
+    "fp": 5,
+    "name": "D0_T3_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.382
+      }
+    ],
+    "tp": 21,
+    "wape": 73.80952380952381,
+    "wape_raw": 73.80952380952381
+  },
+  "D0_T3_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D0",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.4406779661016949,
+    "f1_raw": 0.423728813559322,
+    "fn": 58,
+    "fp": 8,
+    "name": "D0_T3_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.441
+      }
+    ],
+    "tp": 26,
+    "wape": 69.04761904761905,
+    "wape_raw": 69.04761904761905
+  },
+  "D0_T4_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D0",
+      "settings_10fps": {
+        "ema_alpha": 0.0,
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.535031847133758,
+    "f1_raw": 0.5222929936305732,
+    "fn": 42,
+    "fp": 31,
+    "name": "D0_T4_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.535
+      }
+    ],
+    "tp": 42,
+    "wape": 48.80952380952381,
+    "wape_raw": 48.80952380952381
+  },
+  "D0_T4_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D0",
+      "settings_10fps": {
+        "ema_alpha": 0.0,
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.40336134453781514,
+    "f1_raw": 0.40336134453781514,
+    "fn": 60,
+    "fp": 11,
+    "name": "D0_T4_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.403
+      }
+    ],
+    "tp": 24,
+    "wape": 67.85714285714286,
+    "wape_raw": 67.85714285714286
+  },
+  "D0_T4_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D0",
+      "settings_10fps": {
+        "ema_alpha": 0.0,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.496,
+    "f1_raw": 0.496,
+    "fn": 53,
+    "fp": 10,
+    "name": "D0_T4_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.496
+      }
+    ],
+    "tp": 31,
+    "wape": 55.95238095238095,
+    "wape_raw": 55.95238095238095
+  },
+  "D0_T4_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D0",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.0,
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.5,
+    "f1_raw": 0.48333333333333334,
+    "fn": 54,
+    "fp": 6,
+    "name": "D0_T4_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.5
+      }
+    ],
+    "tp": 30,
+    "wape": 61.904761904761905,
+    "wape_raw": 61.904761904761905
+  },
+  "D0_T4_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D0",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.0,
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.3853211009174312,
+    "f1_raw": 0.3669724770642202,
+    "fn": 63,
+    "fp": 4,
+    "name": "D0_T4_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.385
+      }
+    ],
+    "tp": 21,
+    "wape": 75.0,
+    "wape_raw": 75.0
+  },
+  "D0_T4_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D0",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.0,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.4444444444444444,
+    "f1_raw": 0.42735042735042733,
+    "fn": 58,
+    "fp": 7,
+    "name": "D0_T4_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.444
+      }
+    ],
+    "tp": 26,
+    "wape": 65.47619047619048,
+    "wape_raw": 65.47619047619048
+  },
+  "D1_T0_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D1",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7039106145251397,
+    "f1_raw": 0.6256983240223464,
+    "fn": 21,
+    "fp": 32,
+    "name": "D1_T0_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.704
+      }
+    ],
+    "tp": 63,
+    "wape": 44.04761904761905,
+    "wape_raw": 44.04761904761905
+  },
+  "D1_T0_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D1",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.5757575757575758,
+    "f1_raw": 0.48484848484848486,
+    "fn": 46,
+    "fp": 10,
+    "name": "D1_T0_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.576
+      }
+    ],
+    "tp": 38,
+    "wape": 54.76190476190476,
+    "wape_raw": 54.76190476190476
+  },
+  "D1_T0_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D1",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.03,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7034482758620689,
+    "f1_raw": 0.6206896551724138,
+    "fn": 33,
+    "fp": 10,
+    "name": "D1_T0_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.703
+      }
+    ],
+    "tp": 51,
+    "wape": 36.904761904761905,
+    "wape_raw": 36.904761904761905
+  },
+  "D1_T0_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D1",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7631578947368421,
+    "f1_raw": 0.6842105263157895,
+    "fn": 26,
+    "fp": 10,
+    "name": "D1_T0_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.763
+      }
+    ],
+    "tp": 58,
+    "wape": 26.19047619047619,
+    "wape_raw": 26.19047619047619
+  },
+  "D1_T0_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D1",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.5669291338582677,
+    "f1_raw": 0.47244094488188976,
+    "fn": 48,
+    "fp": 7,
+    "name": "D1_T0_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.567
+      }
+    ],
+    "tp": 36,
+    "wape": 53.57142857142857,
+    "wape_raw": 53.57142857142857
+  },
+  "D1_T0_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D1",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.03,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7132867132867133,
+    "f1_raw": 0.6293706293706294,
+    "fn": 33,
+    "fp": 8,
+    "name": "D1_T0_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.713
+      }
+    ],
+    "tp": 51,
+    "wape": 34.523809523809526,
+    "wape_raw": 34.523809523809526
+  },
+  "D1_T1_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D1",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.6741573033707865,
+    "f1_raw": 0.6067415730337079,
+    "fn": 24,
+    "fp": 34,
+    "name": "D1_T1_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.674
+      }
+    ],
+    "tp": 60,
+    "wape": 42.857142857142854,
+    "wape_raw": 42.857142857142854
+  },
+  "D1_T1_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D1",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.5481481481481482,
+    "f1_raw": 0.4740740740740741,
+    "fn": 47,
+    "fp": 14,
+    "name": "D1_T1_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.548
+      }
+    ],
+    "tp": 37,
+    "wape": 51.19047619047619,
+    "wape_raw": 51.19047619047619
+  },
+  "D1_T1_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D1",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.08,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.6577181208053692,
+    "f1_raw": 0.5906040268456376,
+    "fn": 35,
+    "fp": 16,
+    "name": "D1_T1_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.658
+      }
+    ],
+    "tp": 49,
+    "wape": 39.285714285714285,
+    "wape_raw": 39.285714285714285
+  },
+  "D1_T1_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D1",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7105263157894737,
+    "f1_raw": 0.6447368421052632,
+    "fn": 30,
+    "fp": 14,
+    "name": "D1_T1_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.711
+      }
+    ],
+    "tp": 54,
+    "wape": 33.333333333333336,
+    "wape_raw": 33.333333333333336
+  },
+  "D1_T1_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D1",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.53125,
+    "f1_raw": 0.453125,
+    "fn": 50,
+    "fp": 10,
+    "name": "D1_T1_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.531
+      }
+    ],
+    "tp": 34,
+    "wape": 54.76190476190476,
+    "wape_raw": 54.76190476190476
+  },
+  "D1_T1_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D1",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.08,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.6666666666666666,
+    "f1_raw": 0.5972222222222222,
+    "fn": 36,
+    "fp": 12,
+    "name": "D1_T1_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.667
+      }
+    ],
+    "tp": 48,
+    "wape": 40.476190476190474,
+    "wape_raw": 40.476190476190474
+  },
+  "D1_T2_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D1",
+      "settings_10fps": {
+        "high_thresh": 0.5,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.7093023255813954,
+    "f1_raw": 0.6511627906976745,
+    "fn": 23,
+    "fp": 27,
+    "name": "D1_T2_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.709
+      }
+    ],
+    "tp": 61,
+    "wape": 40.476190476190474,
+    "wape_raw": 40.476190476190474
+  },
+  "D1_T2_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D1",
+      "settings_10fps": {
+        "high_thresh": 0.5,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.6153846153846154,
+    "f1_raw": 0.5692307692307692,
+    "fn": 44,
+    "fp": 6,
+    "name": "D1_T2_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.615
+      }
+    ],
+    "tp": 40,
+    "wape": 52.38095238095238,
+    "wape_raw": 52.38095238095238
+  },
+  "D1_T2_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D1",
+      "settings_10fps": {
+        "high_thresh": 0.5,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.6620689655172414,
+    "f1_raw": 0.6344827586206897,
+    "fn": 36,
+    "fp": 13,
+    "name": "D1_T2_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.662
+      }
+    ],
+    "tp": 48,
+    "wape": 44.04761904761905,
+    "wape_raw": 44.04761904761905
+  },
+  "D1_T2_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D1",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "high_thresh": 0.5,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.697986577181208,
+    "f1_raw": 0.6711409395973155,
+    "fn": 32,
+    "fp": 13,
+    "name": "D1_T2_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.698
+      }
+    ],
+    "tp": 52,
+    "wape": 39.285714285714285,
+    "wape_raw": 39.285714285714285
+  },
+  "D1_T2_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D1",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "high_thresh": 0.5,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.5806451612903226,
+    "f1_raw": 0.532258064516129,
+    "fn": 48,
+    "fp": 4,
+    "name": "D1_T2_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.581
+      }
+    ],
+    "tp": 36,
+    "wape": 57.142857142857146,
+    "wape_raw": 57.142857142857146
+  },
+  "D1_T2_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D1",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "high_thresh": 0.5,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.6376811594202898,
+    "f1_raw": 0.5942028985507246,
+    "fn": 40,
+    "fp": 10,
+    "name": "D1_T2_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.638
+      }
+    ],
+    "tp": 44,
+    "wape": 50.0,
+    "wape_raw": 50.0
+  },
+  "D1_T3_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D1",
+      "settings_10fps": {
+        "max_age": 15,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7209302325581395,
+    "f1_raw": 0.6627906976744186,
+    "fn": 22,
+    "fp": 26,
+    "name": "D1_T3_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.721
+      }
+    ],
+    "tp": 62,
+    "wape": 33.333333333333336,
+    "wape_raw": 33.333333333333336
+  },
+  "D1_T3_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D1",
+      "settings_10fps": {
+        "max_age": 15,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.6323529411764706,
+    "f1_raw": 0.5882352941176471,
+    "fn": 41,
+    "fp": 9,
+    "name": "D1_T3_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.632
+      }
+    ],
+    "tp": 43,
+    "wape": 45.23809523809524,
+    "wape_raw": 45.23809523809524
+  },
+  "D1_T3_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D1",
+      "settings_10fps": {
+        "max_age": 15,
+        "min_area": 0.55,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.6896551724137931,
+    "f1_raw": 0.6482758620689655,
+    "fn": 34,
+    "fp": 11,
+    "name": "D1_T3_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.69
+      }
+    ],
+    "tp": 50,
+    "wape": 39.285714285714285,
+    "wape_raw": 39.285714285714285
+  },
+  "D1_T3_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D1",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "max_age": 15,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7074829931972789,
+    "f1_raw": 0.6666666666666666,
+    "fn": 32,
+    "fp": 11,
+    "name": "D1_T3_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.707
+      }
+    ],
+    "tp": 52,
+    "wape": 36.904761904761905,
+    "wape_raw": 36.904761904761905
+  },
+  "D1_T3_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D1",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "max_age": 15,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.5891472868217055,
+    "f1_raw": 0.5426356589147286,
+    "fn": 46,
+    "fp": 7,
+    "name": "D1_T3_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.589
+      }
+    ],
+    "tp": 38,
+    "wape": 51.19047619047619,
+    "wape_raw": 51.19047619047619
+  },
+  "D1_T3_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D1",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "max_age": 15,
+        "min_area": 0.55,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.6618705035971223,
+    "f1_raw": 0.6187050359712231,
+    "fn": 38,
+    "fp": 9,
+    "name": "D1_T3_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.662
+      }
+    ],
+    "tp": 46,
+    "wape": 44.04761904761905,
+    "wape_raw": 44.04761904761905
+  },
+  "D1_T4_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D1",
+      "settings_10fps": {
+        "ema_alpha": 0.0,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7241379310344828,
+    "f1_raw": 0.6666666666666666,
+    "fn": 21,
+    "fp": 27,
+    "name": "D1_T4_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.724
+      }
+    ],
+    "tp": 63,
+    "wape": 38.095238095238095,
+    "wape_raw": 38.095238095238095
+  },
+  "D1_T4_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D1",
+      "settings_10fps": {
+        "ema_alpha": 0.0,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.6417910447761194,
+    "f1_raw": 0.5970149253731343,
+    "fn": 41,
+    "fp": 7,
+    "name": "D1_T4_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.642
+      }
+    ],
+    "tp": 43,
+    "wape": 47.61904761904762,
+    "wape_raw": 47.61904761904762
+  },
+  "D1_T4_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D1",
+      "settings_10fps": {
+        "ema_alpha": 0.0,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7123287671232876,
+    "f1_raw": 0.6712328767123288,
+    "fn": 32,
+    "fp": 10,
+    "name": "D1_T4_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.712
+      }
+    ],
+    "tp": 52,
+    "wape": 38.095238095238095,
+    "wape_raw": 38.095238095238095
+  },
+  "D1_T4_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D1",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "ema_alpha": 0.0,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.738255033557047,
+    "f1_raw": 0.697986577181208,
+    "fn": 29,
+    "fp": 10,
+    "name": "D1_T4_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.738
+      }
+    ],
+    "tp": 55,
+    "wape": 34.523809523809526,
+    "wape_raw": 34.523809523809526
+  },
+  "D1_T4_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D1",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "ema_alpha": 0.0,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.609375,
+    "f1_raw": 0.5625,
+    "fn": 45,
+    "fp": 5,
+    "name": "D1_T4_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.609
+      }
+    ],
+    "tp": 39,
+    "wape": 52.38095238095238,
+    "wape_raw": 52.38095238095238
+  },
+  "D1_T4_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D1",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "ema_alpha": 0.0,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.6906474820143885,
+    "f1_raw": 0.6474820143884892,
+    "fn": 36,
+    "fp": 7,
+    "name": "D1_T4_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.691
+      }
+    ],
+    "tp": 48,
+    "wape": 44.04761904761905,
+    "wape_raw": 44.04761904761905
+  },
+  "D2_T0_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D2",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.05,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7252747252747253,
+    "f1_raw": 0.6593406593406593,
+    "fn": 18,
+    "fp": 32,
+    "name": "D2_T0_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.725
+      }
+    ],
+    "tp": 66,
+    "wape": 45.23809523809524,
+    "wape_raw": 45.23809523809524
+  },
+  "D2_T0_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D2",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.05,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.5736434108527132,
+    "f1_raw": 0.49612403100775193,
+    "fn": 47,
+    "fp": 8,
+    "name": "D2_T0_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.574
+      }
+    ],
+    "tp": 37,
+    "wape": 55.95238095238095,
+    "wape_raw": 55.95238095238095
+  },
+  "D2_T0_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D2",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.05,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.6938775510204082,
+    "f1_raw": 0.6122448979591837,
+    "fn": 33,
+    "fp": 12,
+    "name": "D2_T0_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.694
+      }
+    ],
+    "tp": 51,
+    "wape": 39.285714285714285,
+    "wape_raw": 39.285714285714285
+  },
+  "D2_T0_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D2",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7397260273972602,
+    "f1_raw": 0.6712328767123288,
+    "fn": 30,
+    "fp": 8,
+    "name": "D2_T0_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.74
+      }
+    ],
+    "tp": 54,
+    "wape": 35.714285714285715,
+    "wape_raw": 35.714285714285715
+  },
+  "D2_T0_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D2",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.5555555555555556,
+    "f1_raw": 0.49206349206349204,
+    "fn": 49,
+    "fp": 7,
+    "name": "D2_T0_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.556
+      }
+    ],
+    "tp": 35,
+    "wape": 59.523809523809526,
+    "wape_raw": 59.523809523809526
+  },
+  "D2_T0_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D2",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.6950354609929078,
+    "f1_raw": 0.624113475177305,
+    "fn": 35,
+    "fp": 8,
+    "name": "D2_T0_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.695
+      }
+    ],
+    "tp": 49,
+    "wape": 41.666666666666664,
+    "wape_raw": 41.666666666666664
+  },
+  "D2_T1_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D2",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.05,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7262569832402235,
+    "f1_raw": 0.659217877094972,
+    "fn": 19,
+    "fp": 30,
+    "name": "D2_T1_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.726
+      }
+    ],
+    "tp": 65,
+    "wape": 46.42857142857143,
+    "wape_raw": 46.42857142857143
+  },
+  "D2_T1_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D2",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.05,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.5625,
+    "f1_raw": 0.46875,
+    "fn": 48,
+    "fp": 8,
+    "name": "D2_T1_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.562
+      }
+    ],
+    "tp": 36,
+    "wape": 57.142857142857146,
+    "wape_raw": 57.142857142857146
+  },
+  "D2_T1_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D2",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.05,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.6802721088435374,
+    "f1_raw": 0.5986394557823129,
+    "fn": 34,
+    "fp": 13,
+    "name": "D2_T1_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.68
+      }
+    ],
+    "tp": 50,
+    "wape": 41.666666666666664,
+    "wape_raw": 41.666666666666664
+  },
+  "D2_T1_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D2",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.726027397260274,
+    "f1_raw": 0.6575342465753424,
+    "fn": 31,
+    "fp": 9,
+    "name": "D2_T1_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.726
+      }
+    ],
+    "tp": 53,
+    "wape": 35.714285714285715,
+    "wape_raw": 35.714285714285715
+  },
+  "D2_T1_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D2",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.5511811023622047,
+    "f1_raw": 0.47244094488188976,
+    "fn": 49,
+    "fp": 8,
+    "name": "D2_T1_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.551
+      }
+    ],
+    "tp": 35,
+    "wape": 58.333333333333336,
+    "wape_raw": 58.333333333333336
+  },
+  "D2_T1_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D2",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.6808510638297872,
+    "f1_raw": 0.6099290780141844,
+    "fn": 36,
+    "fp": 9,
+    "name": "D2_T1_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.681
+      }
+    ],
+    "tp": 48,
+    "wape": 41.666666666666664,
+    "wape_raw": 41.666666666666664
+  },
+  "D2_T2_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D2",
+      "settings_10fps": {
+        "high_thresh": 0.6,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.7,
+    "f1_raw": 0.6666666666666666,
+    "fn": 21,
+    "fp": 33,
+    "name": "D2_T2_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.7
+      }
+    ],
+    "tp": 63,
+    "wape": 42.857142857142854,
+    "wape_raw": 42.857142857142854
+  },
+  "D2_T2_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D2",
+      "settings_10fps": {
+        "high_thresh": 0.6,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.5573770491803278,
+    "f1_raw": 0.5081967213114754,
+    "fn": 50,
+    "fp": 4,
+    "name": "D2_T2_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.557
+      }
+    ],
+    "tp": 34,
+    "wape": 59.523809523809526,
+    "wape_raw": 59.523809523809526
+  },
+  "D2_T2_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D2",
+      "settings_10fps": {
+        "high_thresh": 0.6,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.625,
+    "f1_raw": 0.5972222222222222,
+    "fn": 39,
+    "fp": 15,
+    "name": "D2_T2_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.625
+      }
+    ],
+    "tp": 45,
+    "wape": 47.61904761904762,
+    "wape_raw": 47.61904761904762
+  },
+  "D2_T2_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D2",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "high_thresh": 0.6,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.6527777777777778,
+    "f1_raw": 0.6111111111111112,
+    "fn": 37,
+    "fp": 13,
+    "name": "D2_T2_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.653
+      }
+    ],
+    "tp": 47,
+    "wape": 50.0,
+    "wape_raw": 50.0
+  },
+  "D2_T2_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D2",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "high_thresh": 0.6,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.5378151260504201,
+    "f1_raw": 0.48739495798319327,
+    "fn": 52,
+    "fp": 3,
+    "name": "D2_T2_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.538
+      }
+    ],
+    "tp": 32,
+    "wape": 60.714285714285715,
+    "wape_raw": 60.714285714285715
+  },
+  "D2_T2_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D2",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "high_thresh": 0.6,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.5891472868217055,
+    "f1_raw": 0.5426356589147286,
+    "fn": 46,
+    "fp": 7,
+    "name": "D2_T2_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.589
+      }
+    ],
+    "tp": 38,
+    "wape": 53.57142857142857,
+    "wape_raw": 53.57142857142857
+  },
+  "D2_T3_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D2",
+      "settings_10fps": {
+        "max_age": 30,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7191011235955056,
+    "f1_raw": 0.6741573033707865,
+    "fn": 20,
+    "fp": 30,
+    "name": "D2_T3_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.719
+      }
+    ],
+    "tp": 64,
+    "wape": 40.476190476190474,
+    "wape_raw": 40.476190476190474
+  },
+  "D2_T3_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D2",
+      "settings_10fps": {
+        "max_age": 30,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.6141732283464567,
+    "f1_raw": 0.5511811023622047,
+    "fn": 45,
+    "fp": 4,
+    "name": "D2_T3_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.614
+      }
+    ],
+    "tp": 39,
+    "wape": 55.95238095238095,
+    "wape_raw": 55.95238095238095
+  },
+  "D2_T3_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D2",
+      "settings_10fps": {
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.6621621621621622,
+    "f1_raw": 0.6216216216216216,
+    "fn": 35,
+    "fp": 15,
+    "name": "D2_T3_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.662
+      }
+    ],
+    "tp": 49,
+    "wape": 45.23809523809524,
+    "wape_raw": 45.23809523809524
+  },
+  "D2_T3_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D2",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.6861313868613139,
+    "f1_raw": 0.6423357664233577,
+    "fn": 37,
+    "fp": 6,
+    "name": "D2_T3_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.686
+      }
+    ],
+    "tp": 47,
+    "wape": 44.04761904761905,
+    "wape_raw": 44.04761904761905
+  },
+  "D2_T3_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D2",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.5853658536585366,
+    "f1_raw": 0.5365853658536586,
+    "fn": 48,
+    "fp": 3,
+    "name": "D2_T3_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.585
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 58.333333333333336
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 36,
+    "wape": 58.333333333333336,
+    "wape_raw": 58.333333333333336
+  },
+  "D2_T3_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D2",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.6363636363636364,
+    "f1_raw": 0.5909090909090909,
+    "fn": 42,
+    "fp": 6,
+    "name": "D2_T3_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.636
+      }
+    ],
+    "tp": 42,
+    "wape": 50.0,
+    "wape_raw": 50.0
+  },
+  "D2_T4_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D2",
+      "settings_10fps": {
+        "ema_alpha": 0.8,
+        "max_age": 15,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.6896551724137931,
+    "f1_raw": 0.6436781609195402,
+    "fn": 24,
+    "fp": 30,
+    "name": "D2_T4_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.69
+      }
+    ],
+    "tp": 60,
+    "wape": 45.23809523809524,
+    "wape_raw": 45.23809523809524
+  },
+  "D2_T4_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D2",
+      "settings_10fps": {
+        "ema_alpha": 0.8,
+        "max_age": 15,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.5573770491803278,
+    "f1_raw": 0.5081967213114754,
+    "fn": 50,
+    "fp": 4,
+    "name": "D2_T4_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.557
+      }
+    ],
+    "tp": 34,
+    "wape": 59.523809523809526,
+    "wape_raw": 59.523809523809526
+  },
+  "D2_T4_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D2",
+      "settings_10fps": {
+        "ema_alpha": 0.8,
+        "max_age": 15,
+        "min_area": 0.55,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.6086956521739131,
+    "f1_raw": 0.5652173913043478,
+    "fn": 42,
+    "fp": 12,
+    "name": "D2_T4_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.609
+      }
+    ],
+    "tp": 42,
+    "wape": 54.76190476190476,
+    "wape_raw": 54.76190476190476
+  },
+  "D2_T4_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D2",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "ema_alpha": 0.8,
+        "max_age": 15,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.6428571428571429,
+    "f1_raw": 0.6,
+    "fn": 39,
+    "fp": 11,
+    "name": "D2_T4_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.643
+      }
+    ],
+    "tp": 45,
+    "wape": 50.0,
+    "wape_raw": 50.0
+  },
+  "D2_T4_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D2",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "ema_alpha": 0.8,
+        "max_age": 15,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.5378151260504201,
+    "f1_raw": 0.48739495798319327,
+    "fn": 52,
+    "fp": 3,
+    "name": "D2_T4_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.538
+      }
+    ],
+    "tp": 32,
+    "wape": 60.714285714285715,
+    "wape_raw": 60.714285714285715
+  },
+  "D2_T4_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D2",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.8,
+        "max_age": 15,
+        "min_area": 0.55,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.5891472868217055,
+    "f1_raw": 0.5426356589147286,
+    "fn": 46,
+    "fp": 7,
+    "name": "D2_T4_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.589
+      }
+    ],
+    "tp": 38,
+    "wape": 53.57142857142857,
+    "wape_raw": 53.57142857142857
+  },
+  "D3_T0_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D3",
+      "settings_10fps": {
+        "conf": 0.4,
+        "gate": 0.03,
+        "max_age": 15
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.8192771084337349,
+    "f1_raw": 0.7349397590361446,
+    "fn": 16,
+    "fp": 14,
+    "name": "D3_T0_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.819
+      }
+    ],
+    "tp": 68,
+    "wape": 23.80952380952381,
+    "wape_raw": 23.80952380952381
+  },
+  "D3_T0_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D3",
+      "settings_10fps": {
+        "conf": 0.4,
+        "gate": 0.03,
+        "max_age": 15
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7397260273972602,
+    "f1_raw": 0.6575342465753424,
+    "fn": 30,
+    "fp": 8,
+    "name": "D3_T0_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.74
+      }
+    ],
+    "tp": 54,
+    "wape": 38.095238095238095,
+    "wape_raw": 38.095238095238095
+  },
+  "D3_T0_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D3",
+      "settings_10fps": {
+        "conf": 0.4,
+        "gate": 0.03,
+        "max_age": 15,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7901234567901234,
+    "f1_raw": 0.7037037037037037,
+    "fn": 20,
+    "fp": 14,
+    "name": "D3_T0_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.79
+      }
+    ],
+    "tp": 64,
+    "wape": 28.571428571428573,
+    "wape_raw": 28.571428571428573
+  },
+  "D3_T0_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D3",
+      "settings_10fps": {
+        "conf": 0.4,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.03,
+        "max_age": 15
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.8125,
+    "f1_raw": 0.7375,
+    "fn": 19,
+    "fp": 11,
+    "name": "D3_T0_C3",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.812
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 23.80952380952381
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 65,
+    "wape": 23.80952380952381,
+    "wape_raw": 23.80952380952381
+  },
+  "D3_T0_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D3",
+      "settings_10fps": {
+        "conf": 0.4,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.03,
+        "max_age": 15
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7310344827586207,
+    "f1_raw": 0.6482758620689655,
+    "fn": 31,
+    "fp": 8,
+    "name": "D3_T0_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.731
+      }
+    ],
+    "tp": 53,
+    "wape": 36.904761904761905,
+    "wape_raw": 36.904761904761905
+  },
+  "D3_T0_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D3",
+      "settings_10fps": {
+        "conf": 0.4,
+        "confirm": 5,
+        "dead_band": 0.01,
+        "gate": 0.03,
+        "max_age": 15,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7898089171974523,
+    "f1_raw": 0.7133757961783439,
+    "fn": 22,
+    "fp": 11,
+    "name": "D3_T0_C5",
+    "steps": [
+      {
+        "left": 4,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.79
+      },
+      {
+        "left": 4,
+        "rule": "lower pooled WAPE",
+        "value": 27.38095238095238
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.01
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 62,
+    "wape": 27.38095238095238,
+    "wape_raw": 27.38095238095238
+  },
+  "D3_T1_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D3",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8372093023255814,
+    "f1_raw": 0.7558139534883721,
+    "fn": 12,
+    "fp": 16,
+    "name": "D3_T1_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.837
+      }
+    ],
+    "tp": 72,
+    "wape": 19.047619047619047,
+    "wape_raw": 19.047619047619047
+  },
+  "D3_T1_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D3",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7733333333333333,
+    "f1_raw": 0.68,
+    "fn": 26,
+    "fp": 8,
+    "name": "D3_T1_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.773
+      }
+    ],
+    "tp": 58,
+    "wape": 30.952380952380953,
+    "wape_raw": 30.952380952380953
+  },
+  "D3_T1_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D3",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.08,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8143712574850299,
+    "f1_raw": 0.7305389221556886,
+    "fn": 16,
+    "fp": 15,
+    "name": "D3_T1_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.814
+      }
+    ],
+    "tp": 68,
+    "wape": 20.238095238095237,
+    "wape_raw": 20.238095238095237
+  },
+  "D3_T1_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D3",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8452380952380952,
+    "f1_raw": 0.7619047619047619,
+    "fn": 13,
+    "fp": 13,
+    "name": "D3_T1_C3",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.845
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 16.666666666666668
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 71,
+    "wape": 16.666666666666668,
+    "wape_raw": 16.666666666666668
+  },
+  "D3_T1_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D3",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7567567567567568,
+    "f1_raw": 0.6621621621621622,
+    "fn": 28,
+    "fp": 8,
+    "name": "D3_T1_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.757
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 30.952380952380953
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 56,
+    "wape": 30.952380952380953,
+    "wape_raw": 30.952380952380953
+  },
+  "D3_T1_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D3",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.08,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8242424242424242,
+    "f1_raw": 0.7393939393939394,
+    "fn": 16,
+    "fp": 13,
+    "name": "D3_T1_C5",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.824
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 20.238095238095237
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 68,
+    "wape": 20.238095238095237,
+    "wape_raw": 20.238095238095237
+  },
+  "D3_T2_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D3",
+      "settings_10fps": {
+        "high_thresh": 0.5,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8426966292134831,
+    "f1_raw": 0.7752808988764045,
+    "fn": 9,
+    "fp": 19,
+    "name": "D3_T2_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.843
+      }
+    ],
+    "tp": 75,
+    "wape": 19.047619047619047,
+    "wape_raw": 19.047619047619047
+  },
+  "D3_T2_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D3",
+      "settings_10fps": {
+        "high_thresh": 0.5,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8227848101265823,
+    "f1_raw": 0.7468354430379747,
+    "fn": 19,
+    "fp": 9,
+    "name": "D3_T2_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.823
+      }
+    ],
+    "tp": 65,
+    "wape": 23.80952380952381,
+    "wape_raw": 23.80952380952381
+  },
+  "D3_T2_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D3",
+      "settings_10fps": {
+        "high_thresh": 0.5,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8390804597701149,
+    "f1_raw": 0.7701149425287356,
+    "fn": 11,
+    "fp": 17,
+    "name": "D3_T2_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.839
+      }
+    ],
+    "tp": 73,
+    "wape": 19.047619047619047,
+    "wape_raw": 19.047619047619047
+  },
+  "D3_T2_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D3",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "high_thresh": 0.5,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8520710059171598,
+    "f1_raw": 0.7928994082840237,
+    "fn": 12,
+    "fp": 13,
+    "name": "D3_T2_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.852
+      }
+    ],
+    "tp": 72,
+    "wape": 17.857142857142858,
+    "wape_raw": 17.857142857142858
+  },
+  "D3_T2_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D3",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "high_thresh": 0.5,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8235294117647058,
+    "f1_raw": 0.7581699346405228,
+    "fn": 21,
+    "fp": 6,
+    "name": "D3_T2_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.824
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 25.0
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 63,
+    "wape": 25.0,
+    "wape_raw": 25.0
+  },
+  "D3_T2_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D3",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "high_thresh": 0.5,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8466257668711656,
+    "f1_raw": 0.7852760736196319,
+    "fn": 15,
+    "fp": 10,
+    "name": "D3_T2_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.847
+      }
+    ],
+    "tp": 69,
+    "wape": 20.238095238095237,
+    "wape_raw": 20.238095238095237
+  },
+  "D3_T3_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D3",
+      "settings_10fps": {
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.8135593220338984,
+    "f1_raw": 0.7457627118644068,
+    "fn": 12,
+    "fp": 21,
+    "name": "D3_T3_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.814
+      }
+    ],
+    "tp": 72,
+    "wape": 25.0,
+    "wape_raw": 25.0
+  },
+  "D3_T3_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D3",
+      "settings_10fps": {
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7870967741935484,
+    "f1_raw": 0.7225806451612903,
+    "fn": 23,
+    "fp": 10,
+    "name": "D3_T3_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.787
+      }
+    ],
+    "tp": 61,
+    "wape": 29.761904761904763,
+    "wape_raw": 29.761904761904763
+  },
+  "D3_T3_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D3",
+      "settings_10fps": {
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.8023952095808383,
+    "f1_raw": 0.7425149700598802,
+    "fn": 17,
+    "fp": 16,
+    "name": "D3_T3_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.802
+      }
+    ],
+    "tp": 67,
+    "wape": 25.0,
+    "wape_raw": 25.0
+  },
+  "D3_T3_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D3",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.8125,
+    "f1_raw": 0.7625,
+    "fn": 19,
+    "fp": 11,
+    "name": "D3_T3_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.812
+      }
+    ],
+    "tp": 65,
+    "wape": 23.80952380952381,
+    "wape_raw": 23.80952380952381
+  },
+  "D3_T3_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D3",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7837837837837838,
+    "f1_raw": 0.7297297297297297,
+    "fn": 26,
+    "fp": 6,
+    "name": "D3_T3_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.784
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 30.952380952380953
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 58,
+    "wape": 30.952380952380953,
+    "wape_raw": 30.952380952380953
+  },
+  "D3_T3_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D3",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.8076923076923077,
+    "f1_raw": 0.7564102564102564,
+    "fn": 21,
+    "fp": 9,
+    "name": "D3_T3_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.808
+      }
+    ],
+    "tp": 63,
+    "wape": 26.19047619047619,
+    "wape_raw": 26.19047619047619
+  },
+  "D3_T4_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D3",
+      "settings_10fps": {
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8268156424581006,
+    "f1_raw": 0.7597765363128491,
+    "fn": 10,
+    "fp": 21,
+    "name": "D3_T4_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.827
+      }
+    ],
+    "tp": 74,
+    "wape": 22.61904761904762,
+    "wape_raw": 22.61904761904762
+  },
+  "D3_T4_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D3",
+      "settings_10fps": {
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8,
+    "f1_raw": 0.7354838709677419,
+    "fn": 22,
+    "fp": 9,
+    "name": "D3_T4_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.8
+      }
+    ],
+    "tp": 62,
+    "wape": 27.38095238095238,
+    "wape_raw": 27.38095238095238
+  },
+  "D3_T4_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D3",
+      "settings_10fps": {
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8187134502923976,
+    "f1_raw": 0.7602339181286549,
+    "fn": 14,
+    "fp": 17,
+    "name": "D3_T4_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.819
+      }
+    ],
+    "tp": 70,
+    "wape": 22.61904761904762,
+    "wape_raw": 22.61904761904762
+  },
+  "D3_T4_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D3",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8242424242424242,
+    "f1_raw": 0.7757575757575758,
+    "fn": 16,
+    "fp": 13,
+    "name": "D3_T4_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.824
+      }
+    ],
+    "tp": 68,
+    "wape": 22.61904761904762,
+    "wape_raw": 22.61904761904762
+  },
+  "D3_T4_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D3",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7919463087248322,
+    "f1_raw": 0.738255033557047,
+    "fn": 25,
+    "fp": 6,
+    "name": "D3_T4_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.792
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 29.761904761904763
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 59,
+    "wape": 29.761904761904763,
+    "wape_raw": 29.761904761904763
+  },
+  "D3_T4_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D3",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8176100628930818,
+    "f1_raw": 0.7672955974842768,
+    "fn": 19,
+    "fp": 10,
+    "name": "D3_T4_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.818
+      }
+    ],
+    "tp": 65,
+    "wape": 25.0,
+    "wape_raw": 25.0
+  },
+  "D4_T0_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D4",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7741935483870968,
+    "f1_raw": 0.7096774193548387,
+    "fn": 12,
+    "fp": 30,
+    "name": "D4_T0_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.774
+      }
+    ],
+    "tp": 72,
+    "wape": 35.714285714285715,
+    "wape_raw": 35.714285714285715
+  },
+  "D4_T0_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D4",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7532467532467533,
+    "f1_raw": 0.6753246753246753,
+    "fn": 26,
+    "fp": 12,
+    "name": "D4_T0_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.753
+      }
+    ],
+    "tp": 58,
+    "wape": 33.333333333333336,
+    "wape_raw": 33.333333333333336
+  },
+  "D4_T0_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D4",
+      "settings_10fps": {
+        "conf": 0.5,
+        "gate": 0.03,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.8050314465408805,
+    "f1_raw": 0.7295597484276729,
+    "fn": 20,
+    "fp": 11,
+    "name": "D4_T0_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.805
+      }
+    ],
+    "tp": 64,
+    "wape": 25.0,
+    "wape_raw": 25.0
+  },
+  "D4_T0_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D4",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.8343558282208589,
+    "f1_raw": 0.7607361963190185,
+    "fn": 16,
+    "fp": 11,
+    "name": "D4_T0_C3",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.834
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 20.238095238095237
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 68,
+    "wape": 20.238095238095237,
+    "wape_raw": 20.238095238095237
+  },
+  "D4_T0_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D4",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 5,
+        "dead_band": 0.01,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7549668874172185,
+    "f1_raw": 0.6754966887417219,
+    "fn": 27,
+    "fp": 10,
+    "name": "D4_T0_C4",
+    "steps": [
+      {
+        "left": 4,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.755
+      },
+      {
+        "left": 4,
+        "rule": "lower pooled WAPE",
+        "value": 32.142857142857146
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.01
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 57,
+    "wape": 32.142857142857146,
+    "wape_raw": 32.142857142857146
+  },
+  "D4_T0_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D4",
+      "settings_10fps": {
+        "conf": 0.5,
+        "confirm": 5,
+        "dead_band": 0.01,
+        "gate": 0.03,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.8050314465408805,
+    "f1_raw": 0.7295597484276729,
+    "fn": 20,
+    "fp": 11,
+    "name": "D4_T0_C5",
+    "steps": [
+      {
+        "left": 4,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.805
+      },
+      {
+        "left": 4,
+        "rule": "lower pooled WAPE",
+        "value": 25.0
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.01
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 64,
+    "wape": 25.0,
+    "wape_raw": 25.0
+  },
+  "D4_T1_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D4",
+      "settings_10fps": {
+        "conf": 0.6,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7741935483870968,
+    "f1_raw": 0.7096774193548387,
+    "fn": 12,
+    "fp": 30,
+    "name": "D4_T1_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.774
+      }
+    ],
+    "tp": 72,
+    "wape": 30.952380952380953,
+    "wape_raw": 30.952380952380953
+  },
+  "D4_T1_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D4",
+      "settings_10fps": {
+        "conf": 0.6,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7468354430379747,
+    "f1_raw": 0.6708860759493671,
+    "fn": 25,
+    "fp": 15,
+    "name": "D4_T1_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.747
+      }
+    ],
+    "tp": 59,
+    "wape": 30.952380952380953,
+    "wape_raw": 30.952380952380953
+  },
+  "D4_T1_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D4",
+      "settings_10fps": {
+        "conf": 0.6,
+        "gate": 0.08,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7878787878787878,
+    "f1_raw": 0.7151515151515152,
+    "fn": 19,
+    "fp": 16,
+    "name": "D4_T1_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.788
+      }
+    ],
+    "tp": 65,
+    "wape": 22.61904761904762,
+    "wape_raw": 22.61904761904762
+  },
+  "D4_T1_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D4",
+      "settings_10fps": {
+        "conf": 0.6,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8095238095238095,
+    "f1_raw": 0.7380952380952381,
+    "fn": 16,
+    "fp": 16,
+    "name": "D4_T1_C3",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.81
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 19.047619047619047
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 68,
+    "wape": 19.047619047619047,
+    "wape_raw": 19.047619047619047
+  },
+  "D4_T1_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D4",
+      "settings_10fps": {
+        "conf": 0.6,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7483870967741936,
+    "f1_raw": 0.6709677419354839,
+    "fn": 26,
+    "fp": 13,
+    "name": "D4_T1_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.748
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 29.761904761904763
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 58,
+    "wape": 29.761904761904763,
+    "wape_raw": 29.761904761904763
+  },
+  "D4_T1_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D4",
+      "settings_10fps": {
+        "conf": 0.6,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.08,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7878787878787878,
+    "f1_raw": 0.7151515151515152,
+    "fn": 19,
+    "fp": 16,
+    "name": "D4_T1_C5",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.788
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 22.61904761904762
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 65,
+    "wape": 22.61904761904762,
+    "wape_raw": 22.61904761904762
+  },
+  "D4_T2_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D4",
+      "settings_10fps": {
+        "high_thresh": 0.6,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8361581920903954,
+    "f1_raw": 0.768361581920904,
+    "fn": 10,
+    "fp": 19,
+    "name": "D4_T2_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.836
+      }
+    ],
+    "tp": 74,
+    "wape": 17.857142857142858,
+    "wape_raw": 17.857142857142858
+  },
+  "D4_T2_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D4",
+      "settings_10fps": {
+        "high_thresh": 0.6,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8227848101265823,
+    "f1_raw": 0.759493670886076,
+    "fn": 19,
+    "fp": 9,
+    "name": "D4_T2_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.823
+      }
+    ],
+    "tp": 65,
+    "wape": 21.428571428571427,
+    "wape_raw": 21.428571428571427
+  },
+  "D4_T2_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D4",
+      "settings_10fps": {
+        "high_thresh": 0.6,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8383233532934131,
+    "f1_raw": 0.7784431137724551,
+    "fn": 14,
+    "fp": 13,
+    "name": "D4_T2_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.838
+      }
+    ],
+    "tp": 70,
+    "wape": 15.476190476190476,
+    "wape_raw": 15.476190476190476
+  },
+  "D4_T2_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D4",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "high_thresh": 0.6,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8536585365853658,
+    "f1_raw": 0.7804878048780488,
+    "fn": 14,
+    "fp": 10,
+    "name": "D4_T2_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.854
+      }
+    ],
+    "tp": 70,
+    "wape": 14.285714285714286,
+    "wape_raw": 14.285714285714286
+  },
+  "D4_T2_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D4",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.01,
+        "high_thresh": 0.6,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8258064516129032,
+    "f1_raw": 0.7483870967741936,
+    "fn": 20,
+    "fp": 7,
+    "name": "D4_T2_C4",
+    "steps": [
+      {
+        "left": 4,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.826
+      },
+      {
+        "left": 4,
+        "rule": "lower pooled WAPE",
+        "value": 22.61904761904762
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.01
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 64,
+    "wape": 22.61904761904762,
+    "wape_raw": 22.61904761904762
+  },
+  "D4_T2_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D4",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.01,
+        "high_thresh": 0.6,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8395061728395061,
+    "f1_raw": 0.7654320987654321,
+    "fn": 16,
+    "fp": 10,
+    "name": "D4_T2_C5",
+    "steps": [
+      {
+        "left": 3,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.84
+      },
+      {
+        "left": 3,
+        "rule": "lower pooled WAPE",
+        "value": 16.666666666666668
+      },
+      {
+        "left": 1,
+        "rule": "higher dead_band",
+        "value": 0.01
+      }
+    ],
+    "tp": 68,
+    "wape": 16.666666666666668,
+    "wape_raw": 16.666666666666668
+  },
+  "D4_T3_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D4",
+      "settings_10fps": {
+        "max_age": 30,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.8114285714285714,
+    "f1_raw": 0.7542857142857143,
+    "fn": 13,
+    "fp": 20,
+    "name": "D4_T3_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.811
+      }
+    ],
+    "tp": 71,
+    "wape": 25.0,
+    "wape_raw": 25.0
+  },
+  "D4_T3_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D4",
+      "settings_10fps": {
+        "max_age": 30,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.8051948051948052,
+    "f1_raw": 0.7662337662337663,
+    "fn": 22,
+    "fp": 8,
+    "name": "D4_T3_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.805
+      }
+    ],
+    "tp": 62,
+    "wape": 26.19047619047619,
+    "wape_raw": 26.19047619047619
+  },
+  "D4_T3_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D4",
+      "settings_10fps": {
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.8098159509202454,
+    "f1_raw": 0.7730061349693251,
+    "fn": 18,
+    "fp": 13,
+    "name": "D4_T3_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.81
+      }
+    ],
+    "tp": 66,
+    "wape": 22.61904761904762,
+    "wape_raw": 22.61904761904762
+  },
+  "D4_T3_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D4",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.8354430379746836,
+    "f1_raw": 0.7848101265822784,
+    "fn": 18,
+    "fp": 8,
+    "name": "D4_T3_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.835
+      }
+    ],
+    "tp": 66,
+    "wape": 21.428571428571427,
+    "wape_raw": 21.428571428571427
+  },
+  "D4_T3_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D4",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.8079470198675497,
+    "f1_raw": 0.7549668874172185,
+    "fn": 23,
+    "fp": 6,
+    "name": "D4_T3_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.808
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 27.38095238095238
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 61,
+    "wape": 27.38095238095238,
+    "wape_raw": 27.38095238095238
+  },
+  "D4_T3_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D4",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.8205128205128205,
+    "f1_raw": 0.7692307692307693,
+    "fn": 20,
+    "fp": 8,
+    "name": "D4_T3_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.821
+      }
+    ],
+    "tp": 64,
+    "wape": 23.80952380952381,
+    "wape_raw": 23.80952380952381
+  },
+  "D4_T4_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D4",
+      "settings_10fps": {
+        "ema_alpha": 0.8,
+        "max_age": 30,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8314606741573034,
+    "f1_raw": 0.7640449438202247,
+    "fn": 10,
+    "fp": 20,
+    "name": "D4_T4_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.831
+      }
+    ],
+    "tp": 74,
+    "wape": 21.428571428571427,
+    "wape_raw": 21.428571428571427
+  },
+  "D4_T4_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D4",
+      "settings_10fps": {
+        "ema_alpha": 0.8,
+        "max_age": 30,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8375,
+    "f1_raw": 0.775,
+    "fn": 17,
+    "fp": 9,
+    "name": "D4_T4_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.838
+      }
+    ],
+    "tp": 67,
+    "wape": 19.047619047619047,
+    "wape_raw": 19.047619047619047
+  },
+  "D4_T4_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D4",
+      "settings_10fps": {
+        "ema_alpha": 0.8,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8452380952380952,
+    "f1_raw": 0.7857142857142857,
+    "fn": 13,
+    "fp": 13,
+    "name": "D4_T4_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.845
+      }
+    ],
+    "tp": 71,
+    "wape": 16.666666666666668,
+    "wape_raw": 16.666666666666668
+  },
+  "D4_T4_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D4",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.8,
+        "max_age": 30,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8606060606060606,
+    "f1_raw": 0.7878787878787878,
+    "fn": 13,
+    "fp": 10,
+    "name": "D4_T4_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.861
+      }
+    ],
+    "tp": 71,
+    "wape": 15.476190476190476,
+    "wape_raw": 15.476190476190476
+  },
+  "D4_T4_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D4",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.01,
+        "ema_alpha": 0.8,
+        "max_age": 30,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8407643312101911,
+    "f1_raw": 0.7643312101910829,
+    "fn": 18,
+    "fp": 7,
+    "name": "D4_T4_C4",
+    "steps": [
+      {
+        "left": 4,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.841
+      },
+      {
+        "left": 4,
+        "rule": "lower pooled WAPE",
+        "value": 20.238095238095237
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.01
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 66,
+    "wape": 20.238095238095237,
+    "wape_raw": 20.238095238095237
+  },
+  "D4_T4_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D4",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.01,
+        "ema_alpha": 0.8,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.6
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8466257668711656,
+    "f1_raw": 0.7730061349693251,
+    "fn": 15,
+    "fp": 10,
+    "name": "D4_T4_C5",
+    "steps": [
+      {
+        "left": 3,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.847
+      },
+      {
+        "left": 3,
+        "rule": "lower pooled WAPE",
+        "value": 17.857142857142858
+      },
+      {
+        "left": 1,
+        "rule": "higher dead_band",
+        "value": 0.01
+      }
+    ],
+    "tp": 69,
+    "wape": 17.857142857142858,
+    "wape_raw": 17.857142857142858
+  },
+  "D5_T0_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D5",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7909604519774012,
+    "f1_raw": 0.711864406779661,
+    "fn": 14,
+    "fp": 23,
+    "name": "D5_T0_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.791
+      }
+    ],
+    "tp": 70,
+    "wape": 29.761904761904763,
+    "wape_raw": 29.761904761904763
+  },
+  "D5_T0_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D5",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7132867132867133,
+    "f1_raw": 0.6293706293706294,
+    "fn": 33,
+    "fp": 8,
+    "name": "D5_T0_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.713
+      }
+    ],
+    "tp": 51,
+    "wape": 39.285714285714285,
+    "wape_raw": 39.285714285714285
+  },
+  "D5_T0_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D5",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.03,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.8024691358024691,
+    "f1_raw": 0.7160493827160493,
+    "fn": 19,
+    "fp": 13,
+    "name": "D5_T0_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.802
+      }
+    ],
+    "tp": 65,
+    "wape": 26.19047619047619,
+    "wape_raw": 26.19047619047619
+  },
+  "D5_T0_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D5",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.8024691358024691,
+    "f1_raw": 0.7407407407407407,
+    "fn": 19,
+    "fp": 13,
+    "name": "D5_T0_C3",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.802
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 23.80952380952381
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 65,
+    "wape": 23.80952380952381,
+    "wape_raw": 23.80952380952381
+  },
+  "D5_T0_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D5",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 5,
+        "dead_band": 0.01,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.6950354609929078,
+    "f1_raw": 0.624113475177305,
+    "fn": 35,
+    "fp": 8,
+    "name": "D5_T0_C4",
+    "steps": [
+      {
+        "left": 4,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.695
+      },
+      {
+        "left": 4,
+        "rule": "lower pooled WAPE",
+        "value": 41.666666666666664
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.01
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 49,
+    "wape": 41.666666666666664,
+    "wape_raw": 41.666666666666664
+  },
+  "D5_T0_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D5",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 5,
+        "dead_band": 0.01,
+        "gate": 0.03,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7848101265822784,
+    "f1_raw": 0.7215189873417721,
+    "fn": 22,
+    "fp": 12,
+    "name": "D5_T0_C5",
+    "steps": [
+      {
+        "left": 4,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.785
+      },
+      {
+        "left": 4,
+        "rule": "lower pooled WAPE",
+        "value": 26.19047619047619
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.01
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 62,
+    "wape": 26.19047619047619,
+    "wape_raw": 26.19047619047619
+  },
+  "D5_T1_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D5",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7956989247311828,
+    "f1_raw": 0.7204301075268817,
+    "fn": 10,
+    "fp": 28,
+    "name": "D5_T1_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.796
+      }
+    ],
+    "tp": 74,
+    "wape": 28.571428571428573,
+    "wape_raw": 28.571428571428573
+  },
+  "D5_T1_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D5",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7162162162162162,
+    "f1_raw": 0.6486486486486487,
+    "fn": 31,
+    "fp": 11,
+    "name": "D5_T1_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.716
+      }
+    ],
+    "tp": 53,
+    "wape": 38.095238095238095,
+    "wape_raw": 38.095238095238095
+  },
+  "D5_T1_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D5",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.08,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8165680473372781,
+    "f1_raw": 0.7337278106508875,
+    "fn": 15,
+    "fp": 16,
+    "name": "D5_T1_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.817
+      }
+    ],
+    "tp": 69,
+    "wape": 20.238095238095237,
+    "wape_raw": 20.238095238095237
+  },
+  "D5_T1_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D5",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8263473053892215,
+    "f1_raw": 0.7664670658682635,
+    "fn": 15,
+    "fp": 14,
+    "name": "D5_T1_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.826
+      }
+    ],
+    "tp": 69,
+    "wape": 17.857142857142858,
+    "wape_raw": 17.857142857142858
+  },
+  "D5_T1_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D5",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 5,
+        "dead_band": 0.01,
+        "gate": 0.08,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.704225352112676,
+    "f1_raw": 0.6338028169014085,
+    "fn": 34,
+    "fp": 8,
+    "name": "D5_T1_C4",
+    "steps": [
+      {
+        "left": 4,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.704
+      },
+      {
+        "left": 4,
+        "rule": "lower pooled WAPE",
+        "value": 38.095238095238095
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.01
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 50,
+    "wape": 38.095238095238095,
+    "wape_raw": 38.095238095238095
+  },
+  "D5_T1_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D5",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 3,
+        "dead_band": 0.01,
+        "gate": 0.08,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8098159509202454,
+    "f1_raw": 0.7484662576687117,
+    "fn": 18,
+    "fp": 13,
+    "name": "D5_T1_C5",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.81
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 20.238095238095237
+      },
+      {
+        "left": 1,
+        "rule": "higher dead_band",
+        "value": 0.01
+      }
+    ],
+    "tp": 66,
+    "wape": 20.238095238095237,
+    "wape_raw": 20.238095238095237
+  },
+  "D5_T2_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D5",
+      "settings_10fps": {
+        "high_thresh": 0.3,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8333333333333334,
+    "f1_raw": 0.7555555555555555,
+    "fn": 9,
+    "fp": 21,
+    "name": "D5_T2_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.833
+      }
+    ],
+    "tp": 75,
+    "wape": 23.80952380952381,
+    "wape_raw": 23.80952380952381
+  },
+  "D5_T2_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D5",
+      "settings_10fps": {
+        "high_thresh": 0.3,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.7894736842105263,
+    "f1_raw": 0.6973684210526315,
+    "fn": 24,
+    "fp": 8,
+    "name": "D5_T2_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.789
+      }
+    ],
+    "tp": 60,
+    "wape": 28.571428571428573,
+    "wape_raw": 28.571428571428573
+  },
+  "D5_T2_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D5",
+      "settings_10fps": {
+        "high_thresh": 0.3,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8242424242424242,
+    "f1_raw": 0.7515151515151515,
+    "fn": 16,
+    "fp": 13,
+    "name": "D5_T2_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.824
+      }
+    ],
+    "tp": 68,
+    "wape": 22.61904761904762,
+    "wape_raw": 22.61904761904762
+  },
+  "D5_T2_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D5",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "high_thresh": 0.3,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8588957055214724,
+    "f1_raw": 0.7852760736196319,
+    "fn": 14,
+    "fp": 9,
+    "name": "D5_T2_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.859
+      }
+    ],
+    "tp": 70,
+    "wape": 17.857142857142858,
+    "wape_raw": 17.857142857142858
+  },
+  "D5_T2_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D5",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "high_thresh": 0.3,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.7785234899328859,
+    "f1_raw": 0.697986577181208,
+    "fn": 26,
+    "fp": 7,
+    "name": "D5_T2_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.779
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 29.761904761904763
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 58,
+    "wape": 29.761904761904763,
+    "wape_raw": 29.761904761904763
+  },
+  "D5_T2_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D5",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "high_thresh": 0.3,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.825,
+    "f1_raw": 0.75,
+    "fn": 18,
+    "fp": 10,
+    "name": "D5_T2_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.825
+      }
+    ],
+    "tp": 66,
+    "wape": 23.80952380952381,
+    "wape_raw": 23.80952380952381
+  },
+  "D5_T3_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D5",
+      "settings_10fps": {
+        "max_age": 30,
+        "new_track_thresh": 0.3
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7471264367816092,
+    "f1_raw": 0.7126436781609196,
+    "fn": 19,
+    "fp": 25,
+    "name": "D5_T3_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.747
+      }
+    ],
+    "tp": 65,
+    "wape": 38.095238095238095,
+    "wape_raw": 38.095238095238095
+  },
+  "D5_T3_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D5",
+      "settings_10fps": {
+        "max_age": 30,
+        "new_track_thresh": 0.3
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.6762589928057554,
+    "f1_raw": 0.6474820143884892,
+    "fn": 37,
+    "fp": 8,
+    "name": "D5_T3_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.676
+      }
+    ],
+    "tp": 47,
+    "wape": 46.42857142857143,
+    "wape_raw": 46.42857142857143
+  },
+  "D5_T3_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D5",
+      "settings_10fps": {
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.3
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7516778523489933,
+    "f1_raw": 0.738255033557047,
+    "fn": 28,
+    "fp": 9,
+    "name": "D5_T3_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.752
+      }
+    ],
+    "tp": 56,
+    "wape": 36.904761904761905,
+    "wape_raw": 36.904761904761905
+  },
+  "D5_T3_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D5",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "new_track_thresh": 0.3
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7682119205298014,
+    "f1_raw": 0.7417218543046358,
+    "fn": 26,
+    "fp": 9,
+    "name": "D5_T3_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.768
+      }
+    ],
+    "tp": 58,
+    "wape": 34.523809523809526,
+    "wape_raw": 34.523809523809526
+  },
+  "D5_T3_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D5",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "new_track_thresh": 0.3
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.6617647058823529,
+    "f1_raw": 0.6470588235294118,
+    "fn": 39,
+    "fp": 7,
+    "name": "D5_T3_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.662
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 47.61904761904762
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 45,
+    "wape": 47.61904761904762,
+    "wape_raw": 47.61904761904762
+  },
+  "D5_T3_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D5",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.3
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7323943661971831,
+    "f1_raw": 0.7183098591549296,
+    "fn": 32,
+    "fp": 6,
+    "name": "D5_T3_C5",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.732
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 40.476190476190474
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 52,
+    "wape": 40.476190476190474,
+    "wape_raw": 40.476190476190474
+  },
+  "D5_T4_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D5",
+      "settings_10fps": {
+        "ema_alpha": 0.8,
+        "max_age": 30,
+        "new_track_thresh": 0.3
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.735632183908046,
+    "f1_raw": 0.7011494252873564,
+    "fn": 20,
+    "fp": 26,
+    "name": "D5_T4_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.736
+      }
+    ],
+    "tp": 64,
+    "wape": 38.095238095238095,
+    "wape_raw": 38.095238095238095
+  },
+  "D5_T4_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D5",
+      "settings_10fps": {
+        "ema_alpha": 0.8,
+        "max_age": 30,
+        "new_track_thresh": 0.3
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.6417910447761194,
+    "f1_raw": 0.6119402985074627,
+    "fn": 41,
+    "fp": 7,
+    "name": "D5_T4_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.642
+      }
+    ],
+    "tp": 43,
+    "wape": 50.0,
+    "wape_raw": 50.0
+  },
+  "D5_T4_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D5",
+      "settings_10fps": {
+        "ema_alpha": 0.8,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.3
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7248322147651006,
+    "f1_raw": 0.7114093959731543,
+    "fn": 30,
+    "fp": 11,
+    "name": "D5_T4_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.725
+      }
+    ],
+    "tp": 54,
+    "wape": 41.666666666666664,
+    "wape_raw": 41.666666666666664
+  },
+  "D5_T4_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D5",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "ema_alpha": 0.8,
+        "max_age": 30,
+        "new_track_thresh": 0.3
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7560975609756098,
+    "f1_raw": 0.7317073170731707,
+    "fn": 22,
+    "fp": 18,
+    "name": "D5_T4_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.756
+      }
+    ],
+    "tp": 62,
+    "wape": 35.714285714285715,
+    "wape_raw": 35.714285714285715
+  },
+  "D5_T4_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D5",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.8,
+        "max_age": 30,
+        "new_track_thresh": 0.3
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.6363636363636364,
+    "f1_raw": 0.6212121212121212,
+    "fn": 42,
+    "fp": 6,
+    "name": "D5_T4_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.636
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 50.0
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 42,
+    "wape": 50.0,
+    "wape_raw": 50.0
+  },
+  "D5_T4_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D5",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "ema_alpha": 0.8,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.3
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7092198581560284,
+    "f1_raw": 0.6950354609929078,
+    "fn": 34,
+    "fp": 7,
+    "name": "D5_T4_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.709
+      }
+    ],
+    "tp": 50,
+    "wape": 44.04761904761905,
+    "wape_raw": 44.04761904761905
+  },
+  "D6_T0_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D6",
+      "settings_10fps": {
+        "conf": 0.4,
+        "gate": 0.05,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7953216374269005,
+    "f1_raw": 0.7251461988304093,
+    "fn": 16,
+    "fp": 19,
+    "name": "D6_T0_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.795
+      }
+    ],
+    "tp": 68,
+    "wape": 20.238095238095237,
+    "wape_raw": 20.238095238095237
+  },
+  "D6_T0_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D6",
+      "settings_10fps": {
+        "conf": 0.4,
+        "gate": 0.05,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.6762589928057554,
+    "f1_raw": 0.60431654676259,
+    "fn": 37,
+    "fp": 8,
+    "name": "D6_T0_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.676
+      }
+    ],
+    "tp": 47,
+    "wape": 44.04761904761905,
+    "wape_raw": 44.04761904761905
+  },
+  "D6_T0_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D6",
+      "settings_10fps": {
+        "conf": 0.4,
+        "gate": 0.05,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7682119205298014,
+    "f1_raw": 0.7019867549668874,
+    "fn": 26,
+    "fp": 9,
+    "name": "D6_T0_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.768
+      }
+    ],
+    "tp": 58,
+    "wape": 32.142857142857146,
+    "wape_raw": 32.142857142857146
+  },
+  "D6_T0_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D6",
+      "settings_10fps": {
+        "conf": 0.4,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.802547770700637,
+    "f1_raw": 0.7388535031847133,
+    "fn": 21,
+    "fp": 10,
+    "name": "D6_T0_C3",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.803
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 25.0
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 63,
+    "wape": 25.0,
+    "wape_raw": 25.0
+  },
+  "D6_T0_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D6",
+      "settings_10fps": {
+        "conf": 0.4,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.6617647058823529,
+    "f1_raw": 0.5882352941176471,
+    "fn": 39,
+    "fp": 7,
+    "name": "D6_T0_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.662
+      }
+    ],
+    "tp": 45,
+    "wape": 47.61904761904762,
+    "wape_raw": 47.61904761904762
+  },
+  "D6_T0_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D6",
+      "settings_10fps": {
+        "conf": 0.4,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.76,
+    "f1_raw": 0.6933333333333334,
+    "fn": 27,
+    "fp": 9,
+    "name": "D6_T0_C5",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.76
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 33.333333333333336
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 57,
+    "wape": 33.333333333333336,
+    "wape_raw": 33.333333333333336
+  },
+  "D6_T1_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D6",
+      "settings_10fps": {
+        "conf": 0.4,
+        "gate": 0.05,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7976190476190477,
+    "f1_raw": 0.7261904761904762,
+    "fn": 17,
+    "fp": 17,
+    "name": "D6_T1_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.798
+      }
+    ],
+    "tp": 67,
+    "wape": 21.428571428571427,
+    "wape_raw": 21.428571428571427
+  },
+  "D6_T1_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D6",
+      "settings_10fps": {
+        "conf": 0.4,
+        "gate": 0.05,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.6666666666666666,
+    "f1_raw": 0.5957446808510638,
+    "fn": 37,
+    "fp": 10,
+    "name": "D6_T1_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.667
+      }
+    ],
+    "tp": 47,
+    "wape": 44.04761904761905,
+    "wape_raw": 44.04761904761905
+  },
+  "D6_T1_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D6",
+      "settings_10fps": {
+        "conf": 0.4,
+        "gate": 0.05,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7692307692307693,
+    "f1_raw": 0.6923076923076923,
+    "fn": 24,
+    "fp": 12,
+    "name": "D6_T1_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.769
+      }
+    ],
+    "tp": 60,
+    "wape": 30.952380952380953,
+    "wape_raw": 30.952380952380953
+  },
+  "D6_T1_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D6",
+      "settings_10fps": {
+        "conf": 0.4,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8,
+    "f1_raw": 0.725,
+    "fn": 20,
+    "fp": 12,
+    "name": "D6_T1_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.8
+      }
+    ],
+    "tp": 64,
+    "wape": 23.80952380952381,
+    "wape_raw": 23.80952380952381
+  },
+  "D6_T1_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D6",
+      "settings_10fps": {
+        "conf": 0.4,
+        "confirm": 3,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.6618705035971223,
+    "f1_raw": 0.5899280575539568,
+    "fn": 38,
+    "fp": 9,
+    "name": "D6_T1_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.662
+      }
+    ],
+    "tp": 46,
+    "wape": 44.04761904761905,
+    "wape_raw": 44.04761904761905
+  },
+  "D6_T1_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D6",
+      "settings_10fps": {
+        "conf": 0.4,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.05,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.7631578947368421,
+    "f1_raw": 0.6973684210526315,
+    "fn": 26,
+    "fp": 10,
+    "name": "D6_T1_C5",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.763
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 30.952380952380953
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 58,
+    "wape": 30.952380952380953,
+    "wape_raw": 30.952380952380953
+  },
+  "D6_T2_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D6",
+      "settings_10fps": {
+        "high_thresh": 0.5,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.7411764705882353,
+    "f1_raw": 0.6823529411764706,
+    "fn": 21,
+    "fp": 23,
+    "name": "D6_T2_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.741
+      }
+    ],
+    "tp": 63,
+    "wape": 33.333333333333336,
+    "wape_raw": 33.333333333333336
+  },
+  "D6_T2_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D6",
+      "settings_10fps": {
+        "high_thresh": 0.5,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.7285714285714285,
+    "f1_raw": 0.6714285714285714,
+    "fn": 33,
+    "fp": 5,
+    "name": "D6_T2_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.729
+      }
+    ],
+    "tp": 51,
+    "wape": 38.095238095238095,
+    "wape_raw": 38.095238095238095
+  },
+  "D6_T2_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D6",
+      "settings_10fps": {
+        "high_thresh": 0.5,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.7631578947368421,
+    "f1_raw": 0.7105263157894737,
+    "fn": 26,
+    "fp": 10,
+    "name": "D6_T2_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.763
+      }
+    ],
+    "tp": 58,
+    "wape": 35.714285714285715,
+    "wape_raw": 35.714285714285715
+  },
+  "D6_T2_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D6",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "high_thresh": 0.5,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.7682119205298014,
+    "f1_raw": 0.7152317880794702,
+    "fn": 26,
+    "fp": 9,
+    "name": "D6_T2_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.768
+      }
+    ],
+    "tp": 58,
+    "wape": 34.523809523809526,
+    "wape_raw": 34.523809523809526
+  },
+  "D6_T2_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D6",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "high_thresh": 0.5,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.7194244604316546,
+    "f1_raw": 0.6618705035971223,
+    "fn": 34,
+    "fp": 5,
+    "name": "D6_T2_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.719
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 39.285714285714285
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 50,
+    "wape": 39.285714285714285,
+    "wape_raw": 39.285714285714285
+  },
+  "D6_T2_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D6",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "high_thresh": 0.5,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.7586206896551724,
+    "f1_raw": 0.7034482758620689,
+    "fn": 29,
+    "fp": 6,
+    "name": "D6_T2_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.759
+      }
+    ],
+    "tp": 55,
+    "wape": 36.904761904761905,
+    "wape_raw": 36.904761904761905
+  },
+  "D6_T3_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D6",
+      "settings_10fps": {
+        "max_age": 15,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7108433734939759,
+    "f1_raw": 0.6867469879518072,
+    "fn": 25,
+    "fp": 23,
+    "name": "D6_T3_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.711
+      }
+    ],
+    "tp": 59,
+    "wape": 40.476190476190474,
+    "wape_raw": 40.476190476190474
+  },
+  "D6_T3_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D6",
+      "settings_10fps": {
+        "max_age": 15,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.656934306569343,
+    "f1_raw": 0.6423357664233577,
+    "fn": 39,
+    "fp": 8,
+    "name": "D6_T3_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.657
+      }
+    ],
+    "tp": 45,
+    "wape": 46.42857142857143,
+    "wape_raw": 46.42857142857143
+  },
+  "D6_T3_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D6",
+      "settings_10fps": {
+        "max_age": 15,
+        "min_area": 0.55,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7114093959731543,
+    "f1_raw": 0.697986577181208,
+    "fn": 31,
+    "fp": 12,
+    "name": "D6_T3_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.711
+      }
+    ],
+    "tp": 53,
+    "wape": 44.04761904761905,
+    "wape_raw": 44.04761904761905
+  },
+  "D6_T3_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D6",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 15,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7074829931972789,
+    "f1_raw": 0.6938775510204082,
+    "fn": 32,
+    "fp": 11,
+    "name": "D6_T3_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.707
+      }
+    ],
+    "tp": 52,
+    "wape": 39.285714285714285,
+    "wape_raw": 39.285714285714285
+  },
+  "D6_T3_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D6",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 15,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.6417910447761194,
+    "f1_raw": 0.6268656716417911,
+    "fn": 41,
+    "fp": 7,
+    "name": "D6_T3_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.642
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 47.61904761904762
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 43,
+    "wape": 47.61904761904762,
+    "wape_raw": 47.61904761904762
+  },
+  "D6_T3_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D6",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "max_age": 15,
+        "min_area": 0.55,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.6901408450704225,
+    "f1_raw": 0.676056338028169,
+    "fn": 35,
+    "fp": 9,
+    "name": "D6_T3_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.69
+      }
+    ],
+    "tp": 49,
+    "wape": 42.857142857142854,
+    "wape_raw": 42.857142857142854
+  },
+  "D6_T4_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D6",
+      "settings_10fps": {
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7239263803680982,
+    "f1_raw": 0.6871165644171779,
+    "fn": 25,
+    "fp": 20,
+    "name": "D6_T4_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.724
+      }
+    ],
+    "tp": 59,
+    "wape": 36.904761904761905,
+    "wape_raw": 36.904761904761905
+  },
+  "D6_T4_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D6",
+      "settings_10fps": {
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.6956521739130435,
+    "f1_raw": 0.6666666666666666,
+    "fn": 36,
+    "fp": 6,
+    "name": "D6_T4_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.696
+      }
+    ],
+    "tp": 48,
+    "wape": 42.857142857142854,
+    "wape_raw": 42.857142857142854
+  },
+  "D6_T4_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D6",
+      "settings_10fps": {
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7346938775510204,
+    "f1_raw": 0.7074829931972789,
+    "fn": 30,
+    "fp": 9,
+    "name": "D6_T4_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.735
+      }
+    ],
+    "tp": 54,
+    "wape": 39.285714285714285,
+    "wape_raw": 39.285714285714285
+  },
+  "D6_T4_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D6",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7432432432432432,
+    "f1_raw": 0.7162162162162162,
+    "fn": 29,
+    "fp": 9,
+    "name": "D6_T4_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.743
+      }
+    ],
+    "tp": 55,
+    "wape": 38.095238095238095,
+    "wape_raw": 38.095238095238095
+  },
+  "D6_T4_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D6",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.6861313868613139,
+    "f1_raw": 0.656934306569343,
+    "fn": 37,
+    "fp": 6,
+    "name": "D6_T4_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.686
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 44.04761904761905
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 47,
+    "wape": 44.04761904761905,
+    "wape_raw": 44.04761904761905
+  },
+  "D6_T4_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D6",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.5
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7323943661971831,
+    "f1_raw": 0.704225352112676,
+    "fn": 32,
+    "fp": 6,
+    "name": "D6_T4_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.732
+      }
+    ],
+    "tp": 52,
+    "wape": 40.476190476190474,
+    "wape_raw": 40.476190476190474
+  },
+  "D7_T0_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D7",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.8275862068965517,
+    "f1_raw": 0.735632183908046,
+    "fn": 12,
+    "fp": 18,
+    "name": "D7_T0_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.828
+      }
+    ],
+    "tp": 72,
+    "wape": 26.19047619047619,
+    "wape_raw": 26.19047619047619
+  },
+  "D7_T0_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D7",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7973856209150327,
+    "f1_raw": 0.6928104575163399,
+    "fn": 23,
+    "fp": 8,
+    "name": "D7_T0_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.797
+      }
+    ],
+    "tp": 61,
+    "wape": 29.761904761904763,
+    "wape_raw": 29.761904761904763
+  },
+  "D7_T0_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D7",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.03,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.8395061728395061,
+    "f1_raw": 0.7407407407407407,
+    "fn": 16,
+    "fp": 10,
+    "name": "D7_T0_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.84
+      }
+    ],
+    "tp": 68,
+    "wape": 21.428571428571427,
+    "wape_raw": 21.428571428571427
+  },
+  "D7_T0_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D7",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 5,
+        "dead_band": 0.005,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.8484848484848485,
+    "f1_raw": 0.7636363636363637,
+    "fn": 14,
+    "fp": 11,
+    "name": "D7_T0_C3",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.848
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 20.238095238095237
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 70,
+    "wape": 20.238095238095237,
+    "wape_raw": 20.238095238095237
+  },
+  "D7_T0_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D7",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 3,
+        "dead_band": 0.01,
+        "gate": 0.03,
+        "max_age": 5
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.7894736842105263,
+    "f1_raw": 0.6973684210526315,
+    "fn": 24,
+    "fp": 8,
+    "name": "D7_T0_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.789
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 30.952380952380953
+      },
+      {
+        "left": 1,
+        "rule": "higher dead_band",
+        "value": 0.01
+      }
+    ],
+    "tp": 60,
+    "wape": 30.952380952380953,
+    "wape_raw": 30.952380952380953
+  },
+  "D7_T0_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D7",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 5,
+        "dead_band": 0.01,
+        "gate": 0.03,
+        "max_age": 5,
+        "min_area": 0.55
+      },
+      "tracker": "T0"
+    },
+    "f1": 0.8322981366459627,
+    "f1_raw": 0.7453416149068323,
+    "fn": 17,
+    "fp": 10,
+    "name": "D7_T0_C5",
+    "steps": [
+      {
+        "left": 4,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.832
+      },
+      {
+        "left": 4,
+        "rule": "lower pooled WAPE",
+        "value": 22.61904761904762
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.01
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 67,
+    "wape": 22.61904761904762,
+    "wape_raw": 22.61904761904762
+  },
+  "D7_T1_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D7",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.05,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8235294117647058,
+    "f1_raw": 0.7379679144385026,
+    "fn": 7,
+    "fp": 26,
+    "name": "D7_T1_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.824
+      }
+    ],
+    "tp": 77,
+    "wape": 27.38095238095238,
+    "wape_raw": 27.38095238095238
+  },
+  "D7_T1_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D7",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.05,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8271604938271605,
+    "f1_raw": 0.7283950617283951,
+    "fn": 17,
+    "fp": 11,
+    "name": "D7_T1_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.827
+      }
+    ],
+    "tp": 67,
+    "wape": 26.19047619047619,
+    "wape_raw": 26.19047619047619
+  },
+  "D7_T1_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D7",
+      "settings_10fps": {
+        "conf": 0.3,
+        "gate": 0.05,
+        "max_age": 30,
+        "min_area": 0.6
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8538011695906432,
+    "f1_raw": 0.7602339181286549,
+    "fn": 11,
+    "fp": 14,
+    "name": "D7_T1_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.854
+      }
+    ],
+    "tp": 73,
+    "wape": 20.238095238095237,
+    "wape_raw": 20.238095238095237
+  },
+  "D7_T1_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D7",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 3,
+        "dead_band": 0.01,
+        "gate": 0.05,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8636363636363636,
+    "f1_raw": 0.7840909090909091,
+    "fn": 8,
+    "fp": 16,
+    "name": "D7_T1_C3",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.864
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 19.047619047619047
+      },
+      {
+        "left": 1,
+        "rule": "higher dead_band",
+        "value": 0.01
+      }
+    ],
+    "tp": 76,
+    "wape": 19.047619047619047,
+    "wape_raw": 19.047619047619047
+  },
+  "D7_T1_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D7",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 5,
+        "dead_band": 0.01,
+        "gate": 0.05,
+        "max_age": 30
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8227848101265823,
+    "f1_raw": 0.7341772151898734,
+    "fn": 19,
+    "fp": 9,
+    "name": "D7_T1_C4",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.823
+      }
+    ],
+    "tp": 65,
+    "wape": 26.19047619047619,
+    "wape_raw": 26.19047619047619
+  },
+  "D7_T1_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D7",
+      "settings_10fps": {
+        "conf": 0.3,
+        "confirm": 5,
+        "dead_band": 0.01,
+        "gate": 0.05,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T1"
+    },
+    "f1": 0.8538011695906432,
+    "f1_raw": 0.7719298245614035,
+    "fn": 11,
+    "fp": 14,
+    "name": "D7_T1_C5",
+    "steps": [
+      {
+        "left": 4,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.854
+      },
+      {
+        "left": 4,
+        "rule": "lower pooled WAPE",
+        "value": 17.857142857142858
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.01
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 73,
+    "wape": 17.857142857142858,
+    "wape_raw": 17.857142857142858
+  },
+  "D7_T2_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D7",
+      "settings_10fps": {
+        "high_thresh": 0.4,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8539325842696629,
+    "f1_raw": 0.7640449438202247,
+    "fn": 8,
+    "fp": 18,
+    "name": "D7_T2_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.854
+      }
+    ],
+    "tp": 76,
+    "wape": 19.047619047619047,
+    "wape_raw": 19.047619047619047
+  },
+  "D7_T2_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D7",
+      "settings_10fps": {
+        "high_thresh": 0.4,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8333333333333334,
+    "f1_raw": 0.7564102564102564,
+    "fn": 19,
+    "fp": 7,
+    "name": "D7_T2_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.833
+      }
+    ],
+    "tp": 65,
+    "wape": 23.80952380952381,
+    "wape_raw": 23.80952380952381
+  },
+  "D7_T2_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D7",
+      "settings_10fps": {
+        "high_thresh": 0.4,
+        "max_age": 30,
+        "min_area": 0.6
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8395061728395061,
+    "f1_raw": 0.7654320987654321,
+    "fn": 16,
+    "fp": 10,
+    "name": "D7_T2_C2",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.84
+      },
+      {
+        "left": 1,
+        "rule": "lower pooled WAPE",
+        "value": 19.047619047619047
+      }
+    ],
+    "tp": 68,
+    "wape": 19.047619047619047,
+    "wape_raw": 19.047619047619047
+  },
+  "D7_T2_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D7",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "high_thresh": 0.4,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8588957055214724,
+    "f1_raw": 0.7852760736196319,
+    "fn": 14,
+    "fp": 9,
+    "name": "D7_T2_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.859
+      }
+    ],
+    "tp": 70,
+    "wape": 17.857142857142858,
+    "wape_raw": 17.857142857142858
+  },
+  "D7_T2_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D7",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.01,
+        "high_thresh": 0.4,
+        "max_age": 30
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8289473684210527,
+    "f1_raw": 0.75,
+    "fn": 21,
+    "fp": 5,
+    "name": "D7_T2_C4",
+    "steps": [
+      {
+        "left": 4,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.829
+      },
+      {
+        "left": 4,
+        "rule": "lower pooled WAPE",
+        "value": 26.19047619047619
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.01
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 63,
+    "wape": 26.19047619047619,
+    "wape_raw": 26.19047619047619
+  },
+  "D7_T2_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D7",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.01,
+        "high_thresh": 0.4,
+        "max_age": 30,
+        "min_area": 0.55
+      },
+      "tracker": "T2"
+    },
+    "f1": 0.8395061728395061,
+    "f1_raw": 0.7654320987654321,
+    "fn": 16,
+    "fp": 10,
+    "name": "D7_T2_C5",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.84
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 21.428571428571427
+      },
+      {
+        "left": 1,
+        "rule": "higher dead_band",
+        "value": 0.01
+      }
+    ],
+    "tp": 68,
+    "wape": 21.428571428571427,
+    "wape_raw": 21.428571428571427
+  },
+  "D7_T3_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D7",
+      "settings_10fps": {
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.8045977011494253,
+    "f1_raw": 0.7126436781609196,
+    "fn": 14,
+    "fp": 20,
+    "name": "D7_T3_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.805
+      }
+    ],
+    "tp": 70,
+    "wape": 23.80952380952381,
+    "wape_raw": 23.80952380952381
+  },
+  "D7_T3_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D7",
+      "settings_10fps": {
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7631578947368421,
+    "f1_raw": 0.6973684210526315,
+    "fn": 26,
+    "fp": 10,
+    "name": "D7_T3_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.763
+      }
+    ],
+    "tp": 58,
+    "wape": 33.333333333333336,
+    "wape_raw": 33.333333333333336
+  },
+  "D7_T3_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D7",
+      "settings_10fps": {
+        "max_age": 30,
+        "min_area": 0.6,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7848101265822784,
+    "f1_raw": 0.7215189873417721,
+    "fn": 22,
+    "fp": 12,
+    "name": "D7_T3_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.785
+      }
+    ],
+    "tp": 62,
+    "wape": 28.571428571428573,
+    "wape_raw": 28.571428571428573
+  },
+  "D7_T3_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D7",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7974683544303798,
+    "f1_raw": 0.7341772151898734,
+    "fn": 21,
+    "fp": 11,
+    "name": "D7_T3_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.797
+      }
+    ],
+    "tp": 63,
+    "wape": 28.571428571428573,
+    "wape_raw": 28.571428571428573
+  },
+  "D7_T3_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D7",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7567567567567568,
+    "f1_raw": 0.6891891891891891,
+    "fn": 28,
+    "fp": 8,
+    "name": "D7_T3_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.757
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 35.714285714285715
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 56,
+    "wape": 35.714285714285715,
+    "wape_raw": 35.714285714285715
+  },
+  "D7_T3_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D7",
+      "settings_10fps": {
+        "confirm": 3,
+        "dead_band": 0.005,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T3"
+    },
+    "f1": 0.7770700636942676,
+    "f1_raw": 0.7133757961783439,
+    "fn": 23,
+    "fp": 12,
+    "name": "D7_T3_C5",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.777
+      }
+    ],
+    "tp": 61,
+    "wape": 29.761904761904763,
+    "wape_raw": 29.761904761904763
+  },
+  "D7_T4_C0": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C0",
+      "detector": "D7",
+      "settings_10fps": {
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8160919540229885,
+    "f1_raw": 0.735632183908046,
+    "fn": 13,
+    "fp": 19,
+    "name": "D7_T4_C0",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.816
+      }
+    ],
+    "tp": 71,
+    "wape": 23.80952380952381,
+    "wape_raw": 23.80952380952381
+  },
+  "D7_T4_C1": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C1",
+      "detector": "D7",
+      "settings_10fps": {
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7741935483870968,
+    "f1_raw": 0.7096774193548387,
+    "fn": 24,
+    "fp": 11,
+    "name": "D7_T4_C1",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.774
+      }
+    ],
+    "tp": 60,
+    "wape": 32.142857142857146,
+    "wape_raw": 32.142857142857146
+  },
+  "D7_T4_C2": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C2",
+      "detector": "D7",
+      "settings_10fps": {
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7904191616766467,
+    "f1_raw": 0.7305389221556886,
+    "fn": 18,
+    "fp": 17,
+    "name": "D7_T4_C2",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.79
+      }
+    ],
+    "tp": 66,
+    "wape": 25.0,
+    "wape_raw": 25.0
+  },
+  "D7_T4_C3": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C3",
+      "detector": "D7",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.8,
+    "f1_raw": 0.75,
+    "fn": 20,
+    "fp": 12,
+    "name": "D7_T4_C3",
+    "steps": [
+      {
+        "left": 1,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.8
+      }
+    ],
+    "tp": 64,
+    "wape": 26.19047619047619,
+    "wape_raw": 26.19047619047619
+  },
+  "D7_T4_C4": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C4",
+      "detector": "D7",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7651006711409396,
+    "f1_raw": 0.7114093959731543,
+    "fn": 27,
+    "fp": 8,
+    "name": "D7_T4_C4",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.765
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 34.523809523809526
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 57,
+    "wape": 34.523809523809526,
+    "wape_raw": 34.523809523809526
+  },
+  "D7_T4_C5": {
+    "ablation": false,
+    "configuration": {
+      "counter": "C5",
+      "detector": "D7",
+      "settings_10fps": {
+        "confirm": 5,
+        "dead_band": 0.005,
+        "ema_alpha": 0.5,
+        "max_age": 30,
+        "min_area": 0.55,
+        "new_track_thresh": 0.4
+      },
+      "tracker": "T4"
+    },
+    "f1": 0.7770700636942676,
+    "f1_raw": 0.7261146496815286,
+    "fn": 23,
+    "fp": 12,
+    "name": "D7_T4_C5",
+    "steps": [
+      {
+        "left": 2,
+        "rule": "pooled Event-F1 at three decimals",
+        "value": 0.777
+      },
+      {
+        "left": 2,
+        "rule": "lower pooled WAPE",
+        "value": 29.761904761904763
+      },
+      {
+        "left": 2,
+        "rule": "higher dead_band",
+        "value": 0.005
+      },
+      {
+        "left": 1,
+        "rule": "higher confirm",
+        "value": 5
+      }
+    ],
+    "tp": 61,
+    "wape": 29.761904761904763,
+    "wape_raw": 29.761904761904763
+  },
+  "sha256": "42a55f11107e62d3d898fb23f846f8df8ed23adb7567c508d77477a97367dbc5"
+}
